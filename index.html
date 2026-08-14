@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Confiance au travail Gen Z — Formation + Kit RH</title>
+<meta name="description" content="La confiance des jeunes pros a chuté de 20 points en un an. Formation PDF niveau expert (27 €), Kit RH complet (79 €), Pack entreprise avec licence (197 €). Garantie 14 jours.">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Segoe UI', system-ui, sans-serif; background:#070b14; color:#e8ecf5; overflow-x:hidden; }
+  #bg { position:fixed; inset:0; z-index:0; }
+  .content { position:relative; z-index:2; }
+
+  /* Nav */
+  .nav { position:fixed; top:0; left:0; right:0; z-index:10; display:flex; justify-content:space-between; align-items:center;
+         padding:1.2rem 2.5rem; background:linear-gradient(rgba(7,11,20,.85), transparent); }
+  .logo { font-weight:800; font-size:1.15rem; letter-spacing:.02em; }
+  .logo span { color:#22d3ee; }
+  .nav a { color:#aab8d0; text-decoration:none; margin-left:1.5rem; font-size:.9rem; }
+  .nav a:hover { color:#67e8f9; }
+  .nav .btn-nav { padding:.55rem 1.2rem; border-radius:999px; background:linear-gradient(120deg,#06b6d4,#8b5cf6); color:#fff; font-weight:600; }
+  .nav .btn-nav:hover { color:#fff; box-shadow:0 0 25px rgba(139,92,246,.5); }
+
+  /* Hero */
+  .hero { position:relative; height:100vh; display:flex; align-items:center; justify-content:center; text-align:center; perspective:1000px; }
+  .hero-inner { transform-style:preserve-3d; }
+  .layer { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; will-change:transform; }
+  .badge { display:inline-block; padding:.35rem 1rem; border-radius:999px; border:1px solid rgba(34,211,238,.45); color:#67e8f9; font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; background:rgba(6,182,212,.1); margin-bottom:1.2rem; }
+  .title { font-size:clamp(2.2rem, 6.5vw, 4.8rem); font-weight:800; letter-spacing:-0.02em; line-height:1.1;
+           background:linear-gradient(120deg,#67e8f9,#22d3ee,#a78bfa); -webkit-background-clip:text; background-clip:text; color:transparent;
+           text-shadow:0 0 40px rgba(34,211,238,.25); }
+  .title em { font-style:normal; background:linear-gradient(120deg,#a78bfa,#f0abfc); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .subtitle { font-size:clamp(1rem, 2.2vw, 1.45rem); color:#9fb0c9; margin-top:1.2rem; font-weight:300; }
+  .cta { margin-top:2.5rem; display:inline-flex; gap:.8rem; flex-wrap:wrap; justify-content:center; }
+  .btn { padding:.9rem 2rem; border-radius:999px; font-weight:600; text-decoration:none; transition:transform .2s, box-shadow .2s; font-size:.95rem; }
+  .btn-primary { background:linear-gradient(120deg,#06b6d4,#8b5cf6); color:#fff; box-shadow:0 0 30px rgba(139,92,246,.4); }
+  .btn-ghost { border:1px solid rgba(255,255,255,.25); color:#dbe4f0; }
+  .btn:hover { transform:translateY(-3px) scale(1.03); box-shadow:0 0 45px rgba(139,92,246,.65); }
+
+  .scroll-hint { position:absolute; bottom:2.2rem; left:50%; transform:translateX(-50%); color:#5b6b85; font-size:.8rem; letter-spacing:.25em; text-transform:uppercase; animation:float 2.4s ease-in-out infinite; }
+  @keyframes float { 0%,100%{transform:translate(-50%,0)} 50%{transform:translate(-50%,-10px)} }
+
+  /* Sections */
+  section.block { min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:5rem 6vw; }
+  .sec-head { text-align:center; max-width:760px; margin-bottom:3rem; }
+  .sec-head h2 { font-size:clamp(1.8rem, 4vw, 2.8rem); margin-bottom:1rem;
+                 background:linear-gradient(120deg,#67e8f9,#a78bfa); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .sec-head p { color:#aab8d0; line-height:1.7; }
+  .kicker { color:#22d3ee; font-size:.8rem; letter-spacing:.2em; text-transform:uppercase; margin-bottom:.8rem; }
+
+  /* Modules */
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1.4rem; max-width:1150px; width:100%; }
+  .mod { background:rgba(13,18,32,.7); border:1px solid rgba(255,255,255,.09); border-radius:20px; padding:1.8rem 1.6rem;
+         backdrop-filter:blur(14px); transition:transform .25s, border-color .25s, box-shadow .25s; }
+  .mod:hover { transform:translateY(-6px); border-color:rgba(34,211,238,.45); box-shadow:0 20px 50px rgba(0,0,0,.5), 0 0 30px rgba(139,92,246,.15); }
+  .mod .num { font-size:1.15rem; font-weight:800; background:linear-gradient(120deg,#22d3ee,#a78bfa); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .mod h3 { font-size:1.15rem; margin:.6rem 0 .7rem; }
+  .mod p { color:#aab8d0; font-size:.92rem; line-height:1.6; }
+
+  /* Offres */
+  .offers { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1.6rem; max-width:1150px; width:100%; align-items:stretch; }
+  .offer { background:rgba(13,18,32,.7); border:1px solid rgba(255,255,255,.09); border-radius:22px; padding:2.2rem 2rem;
+           backdrop-filter:blur(14px); display:flex; flex-direction:column; transition:transform .25s, box-shadow .25s; }
+  .offer:hover { transform:translateY(-6px); box-shadow:0 25px 60px rgba(0,0,0,.55); }
+  .offer.pop { border:1px solid rgba(139,92,246,.6); box-shadow:0 0 40px rgba(139,92,246,.2); }
+  .offer .flag { display:inline-block; align-self:flex-start; padding:.25rem .8rem; border-radius:999px; font-size:.72rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase;
+                 background:linear-gradient(120deg,#06b6d4,#8b5cf6); color:#fff; margin-bottom:1.1rem; }
+  .offer h3 { font-size:1.25rem; margin-bottom:.4rem; }
+  .offer .tagline { color:#7c8aa5; font-size:.85rem; margin-bottom:1.2rem; }
+  .offer .prix { font-size:2.6rem; font-weight:800; margin-bottom:1.2rem;
+                 background:linear-gradient(120deg,#67e8f9,#a78bfa); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .offer .prix small { font-size:.9rem; color:#7c8aa5; -webkit-text-fill-color:#7c8aa5; font-weight:400; }
+  .offer ul { list-style:none; margin-bottom:1.8rem; flex:1; }
+  .offer li { color:#aab8d0; font-size:.9rem; line-height:1.55; padding:.35rem 0 .35rem 1.5rem; position:relative; }
+  .offer li::before { content:'✓'; position:absolute; left:0; color:#22d3ee; font-weight:700; }
+  .offer .btn { text-align:center; display:block; }
+  .offer .btn-buy { background:linear-gradient(120deg,#06b6d4,#8b5cf6); color:#fff; box-shadow:0 0 25px rgba(139,92,246,.35); }
+
+  /* Formulaire */
+  .order-card { max-width:640px; background:rgba(13,18,32,.75); border:1px solid rgba(255,255,255,.1); border-radius:24px;
+                padding:2.6rem; backdrop-filter:blur(16px); transform-style:preserve-3d; will-change:transform; box-shadow:0 30px 80px rgba(0,0,0,.55); width:100%; }
+  .order-card h2 { font-size:1.7rem; margin-bottom:.6rem; background:linear-gradient(120deg,#67e8f9,#a78bfa); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .order-card .note { color:#7c8aa5; font-size:.88rem; line-height:1.6; margin-bottom:1.6rem; }
+  .order-card label { display:block; color:#9fb0c9; font-size:.82rem; margin:.9rem 0 .35rem; letter-spacing:.03em; }
+  .order-card input, .order-card select { width:100%; background:rgba(7,11,20,.7); border:1px solid rgba(255,255,255,.14); color:#e8ecf5;
+          border-radius:10px; padding:.85rem 1rem; font-size:.95rem; outline:none; transition:border-color .2s; font-family:inherit; }
+  .order-card input:focus, .order-card select:focus { border-color:#22d3ee; }
+  .order-card select option { background:#0d1220; }
+  .order-card button { width:100%; margin-top:1.6rem; padding:1rem; border:none; border-radius:12px; cursor:pointer; font-size:1rem; font-weight:700; font-family:inherit;
+          background:linear-gradient(120deg,#06b6d4,#8b5cf6); color:#fff; transition:transform .2s, box-shadow .2s; }
+  .order-card button:hover { transform:translateY(-2px); box-shadow:0 0 35px rgba(139,92,246,.6); }
+  .ok { display:none; margin-top:1.2rem; padding:1rem 1.2rem; border-radius:12px; background:rgba(16,185,129,.12); border:1px solid rgba(16,185,129,.4); color:#6ee7b7; font-size:.92rem; line-height:1.5; }
+  .err { display:none; margin-top:1.2rem; padding:1rem 1.2rem; border-radius:12px; background:rgba(239,68,68,.1); border:1px solid rgba(239,68,68,.4); color:#fca5a5; font-size:.92rem; line-height:1.5; }
+  .reassure { display:flex; gap:1.6rem; margin-top:1.4rem; flex-wrap:wrap; justify-content:center; color:#7c8aa5; font-size:.82rem; }
+  .reassure span { display:inline-flex; align-items:center; gap:.4rem; }
+  .reassure .ic { color:#22d3ee; }
+
+  /* Footer */
+  .footer { text-align:center; padding:3rem 2rem 2.5rem; border-top:1px solid rgba(255,255,255,.07); color:#5b6b85; font-size:.85rem; line-height:1.8; }
+  .footer a { color:#67e8f9; text-decoration:none; }
+  .footer a:hover { text-decoration:underline; }
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="logo">Confiance<span> Gen Z</span></div>
+  <div>
+    <a href="#formation">La formation</a>
+    <a href="#offres">Offres</a>
+    <a class="btn-nav" href="#commander">Commander →</a>
+  </div>
+</nav>
+
+<canvas id="bg"></canvas>
+
+<div class="content">
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="layer" data-depth="0.45">
+      <div style="text-align:center">
+        <div class="badge">Formation + Kit RH — niveau expert</div>
+        <div class="title" id="titre">La confiance des jeunes pros<br>a chuté de <em>20 points</em> en un an —<br>offrez-leur le retour.</div>
+      </div>
+    </div>
+    <div class="layer" data-depth="0.55" style="top:66%">
+      <div class="subtitle">En 2 semaines, vos jeunes collaborateurs gagnent en confiance,<br>osent décider et travaillent en autonomie.</div>
+    </div>
+    <div class="layer" data-depth="0.7" style="top:80%">
+      <div class="cta">
+        <a class="btn btn-primary" href="#formation">Découvrir la formation →</a>
+        <a class="btn btn-ghost" href="#commander">Commander le kit RH</a>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint">Défilez</div>
+</section>
+
+<section class="block" id="formation">
+  <div class="sec-head">
+    <div class="kicker">La formation</div>
+    <h2>7 modules niveau expert pour restaurer la confiance</h2>
+    <p>Chaque module : leçon dense, exemple réel tiré du terrain et exercice pratique. À lire seul ou à déployer avec votre équipe — le format est pensé pour être appliqué dès le lendemain.</p>
+  </div>
+  <div class="grid">
+    <div class="mod"><div class="num">01</div><h3>Le syndrome de l'imposteur Gen Z</h3><p>Comprendre le mécanisme, les 4 déclencheurs chez les 20-30 ans et le protocole de recadrage en 3 étapes.</p></div>
+    <div class="mod"><div class="num">02</div><h3>Le feedback qui rassure</h3><p>La méthode SBI (Situation, Comportement, Impact) : formuler sans blesser, recevoir sans s'effondrer.</p></div>
+    <div class="mod"><div class="num">03</div><h3>L'autonomie pas-à-pas</h3><p>La matrice de délégation progressive : mission claire, critères de réussite, points de contrôle sans micro-management.</p></div>
+    <div class="mod"><div class="num">04</div><h3>La reconnaissance qui retient</h3><p>Les 4 types de reconnaissance, la règle des 24 h et la différence entre valoriser et flatter.</p></div>
+    <div class="mod"><div class="num">05</div><h3>Le mentorat 15 min / semaine</h3><p>Le format du check-in court : 6 questions qui débloquent, un suivi sans réunion inutile.</p></div>
+    <div class="mod"><div class="num">06</div><h3>L'erreur sans sanction</h3><p>Le post-mortem sans blâme, la méthode des 5 pourquoi et l'erreur transformée en leçon collective.</p></div>
+    <div class="mod"><div class="num">07</div><h3>Le plan 30 jours</h3><p>Le déploiement jour par jour : indicateurs de confiance mesurables, rituels d'équipe, clôture et bilan.</p></div>
+  </div>
+</section>
+
+<section class="block" id="offres">
+  <div class="sec-head">
+    <div class="kicker">Les offres</div>
+    <h2>Choisissez votre formule</h2>
+    <p>Livraison immédiate par email après commande. Garantie « satisfait ou remboursé » 14 jours, sans condition.</p>
+  </div>
+  <div class="offers">
+    <div class="offer">
+      <h3>📘 Formation PDF</h3>
+      <div class="tagline">Pour le jeune pro qui veut reprendre confiance, seul et à son rythme.</div>
+      <div class="prix">27 €<small> / une fois</small></div>
+      <ul>
+        <li>Les 7 modules niveau expert (~4 h de lecture)</li>
+        <li>Exemples réels + exercices pratiques par module</li>
+        <li>Checklist finale de confiance</li>
+        <li>Livraison immédiate en PDF</li>
+        <li>Garantie 14 jours</li>
+      </ul>
+      <a class="btn btn-buy" href="#commander" onclick="choisir(0)">Commander →</a>
+    </div>
+    <div class="offer pop">
+      <div class="flag">Le plus complet</div>
+      <h3>🧰 Kit RH complet</h3>
+      <div class="tagline">Pour le manager ou la RH qui veut outiller toute une équipe.</div>
+      <div class="prix">79 €<small> / une fois</small></div>
+      <ul>
+        <li>La formation PDF complète (27 € incluse)</li>
+        <li>Script d'atelier de 90 min, minute par minute</li>
+        <li>20 questions d'entretien de confiance</li>
+        <li>Checklist d'intégration des jeunes pros</li>
+        <li>Template de plan d'action individuel</li>
+        <li>Garantie 14 jours</li>
+      </ul>
+      <a class="btn btn-buy" href="#commander" onclick="choisir(1)">Commander →</a>
+    </div>
+    <div class="offer">
+      <h3>🏢 Pack entreprise</h3>
+      <div class="tagline">Pour déployer la confiance dans toute l'organisation, en toute légalité.</div>
+      <div class="prix">197 €<small> / licence équipe</small></div>
+      <ul>
+        <li>Le Kit RH complet (79 € inclus)</li>
+        <li>Licence d'utilisation jusqu'à 25 managers</li>
+        <li>Droit de diffusion interne et d'impression</li>
+        <li>Fichiers modifiables aux couleurs de l'entreprise</li>
+        <li>Mises à jour incluses 12 mois</li>
+        <li>Garantie 14 jours</li>
+      </ul>
+      <a class="btn btn-buy" href="#commander" onclick="choisir(2)">Commander →</a>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="commander">
+  <div class="order-card" id="carte">
+    <h2>📦 Commander</h2>
+    <p class="note">Après votre commande, vous recevez une confirmation par email avec le lien de paiement sécurisé. Vos fichiers vous sont livrés dès réception du paiement.</p>
+    <label for="f-nom">Votre nom</label>
+    <input id="f-nom" placeholder="Prénom Nom" autocomplete="name">
+    <label for="f-email">Votre email</label>
+    <input id="f-email" type="email" placeholder="vous@exemple.fr" autocomplete="email">
+    <label for="f-offre">Offre choisie</label>
+    <select id="f-offre">
+      <option value="Formation PDF — 27 €">📘 Formation PDF — 27 €</option>
+      <option value="Kit RH complet — 79 €">🧰 Kit RH complet — 79 €</option>
+      <option value="Pack entreprise (licence) — 197 €">🏢 Pack entreprise (licence) — 197 €</option>
+    </select>
+    <button onclick="commander()">Commander →</button>
+    <div class="ok" id="ok">✅ Commande envoyée ! Vérifiez votre boîte mail : vous recevez la confirmation et le lien de paiement dans quelques minutes.</div>
+    <div class="err" id="err">⚠️ Merci de remplir votre nom et un email valide.</div>
+    <div class="reassure">
+      <span><span class="ic">🔒</span> Paiement sécurisé</span>
+      <span><span class="ic">⚡</span> Livraison immédiate</span>
+      <span><span class="ic">↩️</span> Garantie 14 jours</span>
+    </div>
+  </div>
+</section>
+
+<div class="footer">
+  <strong>Confiance au travail Gen Z</strong> — Formation PDF 27 € · Kit RH complet 79 € · Pack entreprise 197 €<br>
+  Une question ? Écrivez-nous : <a href="mailto:confiancegenz.contact@gmail.com">confiancegenz.contact@gmail.com</a><br>
+  © 2026 Confiance au travail Gen Z — Tous droits réservés
+</div>
+
+</div><!-- /content -->
+
+<script src="https://unpkg.com/three@0.152.2/build/three.min.js"></script>
+<script>
+/* ============ SCÈNE 3D WEBGL ============ */
+const canvas = document.getElementById('bg');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias:true, alpha:true });
+renderer.setSize(innerWidth, innerHeight);
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(60, innerWidth/innerHeight, .1, 100);
+camera.position.z = 8;
+
+/* Particules étoiles */
+const COUNT = 1800;
+const pos = new Float32Array(COUNT*3);
+const col = new Float32Array(COUNT*3);
+for (let i=0;i<COUNT;i++){
+  pos[i*3]   = (Math.random()-.5)*22;
+  pos[i*3+1] = (Math.random()-.5)*14;
+  pos[i*3+2] = (Math.random()-.5)*10 - 2;
+  const c = new THREE.Color().setHSL(.52 + Math.random()*.18, .85, .5 + Math.random()*.4);
+  col[i*3]=c.r; col[i*3+1]=c.g; col[i*3+2]=c.b;
+}
+const geo = new THREE.BufferGeometry();
+geo.setAttribute('position', new THREE.BufferAttribute(pos,3));
+geo.setAttribute('color', new THREE.BufferAttribute(col,3));
+const pts = new THREE.Points(geo, new THREE.PointsMaterial({ size:.035, vertexColors:true, transparent:true, opacity:.85 }));
+scene.add(pts);
+
+/* Objets 3D centraux : icosaèdres wireframe cyan + violet */
+const core = new THREE.Mesh(
+  new THREE.IcosahedronGeometry(1.6, 1),
+  new THREE.MeshBasicMaterial({ color:0x22d3ee, wireframe:true, transparent:true, opacity:.28 })
+);
+scene.add(core);
+
+const core2 = new THREE.Mesh(
+  new THREE.IcosahedronGeometry(2.2, 1),
+  new THREE.MeshBasicMaterial({ color:0x8b5cf6, wireframe:true, transparent:true, opacity:.10 })
+);
+scene.add(core2);
+
+/* Anneau orbital */
+const ring = new THREE.Mesh(
+  new THREE.TorusGeometry(3.1, .008, 8, 90),
+  new THREE.MeshBasicMaterial({ color:0xa78bfa, transparent:true, opacity:.35 })
+);
+scene.add(ring);
+
+const mouse = { x:0, y:0 };
+addEventListener('mousemove', e => {
+  mouse.x = (e.clientX/innerWidth -.5)*2;
+  mouse.y = (e.clientY/innerHeight -.5)*2;
+});
+
+addEventListener('resize', () => {
+  camera.aspect = innerWidth/innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth, innerHeight);
+});
+
+/* ============ PARALLAXE CSS 3D ============ */
+const layers = document.querySelectorAll('.layer');
+addEventListener('mousemove', e => {
+  const x = (e.clientX/innerWidth -.5)*2, y = (e.clientY/innerHeight -.5)*2;
+  layers.forEach(l => {
+    const d = parseFloat(l.dataset.depth);
+    l.style.transform = `translate3d(${x*22*d}px, ${y*16*d}px, 0)`;
+  });
+  core.rotation.y += .0008; core.rotation.x += .0003;
+  ring.rotation.z += .0005;
+});
+
+/* Scroll : profondeur + rotation */
+addEventListener('scroll', () => {
+  const t = scrollY/innerHeight;
+  camera.position.z = 8 - t*4;
+  core.rotation.y = t*Math.PI*2;
+});
+
+/* Carte 3D au survol */
+const carte = document.getElementById('carte');
+if (carte) {
+  carte.addEventListener('mousemove', e => {
+    const r = carte.getBoundingClientRect();
+    const rx = (e.clientY - r.top)/r.height -.5, ry = (e.clientX - r.left)/r.width -.5;
+    carte.style.transform = `rotateX(${rx*-8}deg) rotateY(${ry*10}deg) translateZ(0)`;
+  });
+  carte.addEventListener('mouseleave', () => { carte.style.transform = 'rotateX(0) rotateY(0)'; });
+}
+
+/* Boucle d'animation */
+(function animate(){
+  requestAnimationFrame(animate);
+  pts.rotation.y += .0006;
+  pts.rotation.x += .0002;
+  core.rotation.y += .0015;
+  core2.rotation.y -= .0008;
+  ring.rotation.x += .0012;
+  camera.position.x += (mouse.x*1.2 - camera.position.x)*.04;
+  camera.position.y += (-mouse.y*.9 - camera.position.y)*.04;
+  camera.lookAt(0,0,0);
+  renderer.render(scene, camera);
+})();
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>
+/* ============ COMMANDE — EmailJS (envoi réel) ============ */
+emailjs.init("8Pui4ZEqxW2jRVF7h");
+
+/* Boutons « Commander » des offres : présélectionne l'offre + scroll */
+function choisir(i){
+  const sel = document.getElementById('f-offre');
+  sel.selectedIndex = i;
+}
+
+/* Envoi de la commande */
+function commander(){
+  const name = document.getElementById('f-nom').value.trim();
+  const email = document.getElementById('f-email').value.trim();
+  const offre = document.getElementById('f-offre').value;
+  const ok = document.getElementById('ok');
+  const err = document.getElementById('err');
+  ok.style.display = 'none';
+  err.style.display = 'none';
+  const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  if (!name || !emailOk) { err.style.display = 'block'; return; }
+  emailjs.send("service_cy1ytdb", "template_xpo58cv", {
+    site: 'Confiance au travail Gen Z',
+    name: name,
+    email: email,
+    question: 'Commande : ' + offre
+  }).then(() => {
+    ok.style.display = 'block';
+    document.getElementById('f-nom').value = '';
+    document.getElementById('f-email').value = '';
+  }).catch(e => {
+    err.textContent = 'Une erreur est survenue (' + (e && e.text ? e.text : 'réseau') + '). Réessayez ou écrivez-nous : confiancegenz.contact@gmail.com';
+    err.style.display = 'block';
+  });
+}
+</script>
+
+<!-- Chatbot FAQ + leads -->
+<script src="chatbot-config.js"></script>
+<script src="chatbot.js"></script>
+</body>
+</html>

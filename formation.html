@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La confiance au travail pour la génération Z — Formation complète (7 modules)</title>
+<meta name="description" content="Formation PDF complète : la confiance au travail pour les 20-30 ans. 7 modules niveau expert, exemples réels, exercices, plan d'action 90 jours. 27 €.">
+<style>
+  :root { --teal:#0d9488; --dark:#0b1f1b; --ink:#1c2b27; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:Georgia, 'Times New Roman', serif; background:#eef3f1; color:var(--ink); line-height:1.75; }
+  .wrap { max-width:860px; margin:0 auto; padding:2.5rem 2rem 5rem; }
+
+  header.top { display:flex; justify-content:space-between; align-items:center; margin-bottom:2rem; }
+  .logo { font-weight:800; font-family:'Segoe UI',sans-serif; font-size:1.05rem; color:var(--dark); }
+  .logo span { color:var(--teal); }
+  header.top a { font-family:'Segoe UI',sans-serif; color:var(--teal); text-decoration:none; font-size:.88rem; }
+
+  .cover { background:linear-gradient(135deg,#0b2b24,#0d9488); color:#fff; border-radius:18px; padding:2.8rem 2.6rem; margin-bottom:2.5rem; }
+  .cover h1 { font-size:clamp(1.7rem,4vw,2.5rem); line-height:1.25; margin-bottom:1rem; font-family:'Segoe UI',sans-serif; font-weight:800; }
+  .cover .promesse { font-size:1.06rem; line-height:1.7; opacity:.95; font-style:italic; margin-bottom:1.3rem; }
+  .cover .meta { display:flex; flex-wrap:wrap; gap:.5rem 1.4rem; font-family:'Segoe UI',sans-serif; font-size:.85rem; opacity:.9; }
+  .cover .meta b { font-weight:700; }
+
+  .box { background:#fff; border:1px solid #dce7e3; border-radius:14px; padding:1.5rem 1.7rem; margin:1.4rem 0; }
+  .box h2 { font-family:'Segoe UI',sans-serif; font-size:1.05rem; color:var(--dark); margin-bottom:.5rem; }
+  .box p { font-size:.98rem; }
+  .box ul { padding-left:1.4rem; }
+  .box li { margin:.35rem 0; font-size:.97rem; }
+
+  .module { background:#fff; border:1px solid #dce7e3; border-left:5px solid var(--teal); border-radius:14px; padding:2rem 2.2rem; margin:2.2rem 0; }
+  .module .mnum { font-family:'Segoe UI',sans-serif; font-size:.8rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--teal); }
+  .module h2 { font-family:'Segoe UI',sans-serif; font-size:1.45rem; color:var(--dark); margin:.2rem 0 1rem; }
+  .module h3 { font-family:'Segoe UI',sans-serif; font-size:1.05rem; color:var(--dark); margin:1.4rem 0 .5rem; }
+  .module p { margin-bottom:.9rem; font-size:.99rem; }
+  .module ul, .module ol { padding-left:1.5rem; margin-bottom:.9rem; }
+  .module li { margin:.4rem 0; font-size:.97rem; }
+  .exemple { background:#f0faf7; border:1px solid #bfe8df; border-radius:10px; padding:1rem 1.2rem; margin:1rem 0; font-size:.95rem; }
+  .exemple b { color:var(--teal); font-family:'Segoe UI',sans-serif; font-size:.8rem; letter-spacing:.06em; text-transform:uppercase; }
+  .exercice { background:#fdf6ec; border:1px solid #f0dcb8; border-radius:10px; padding:1rem 1.2rem; margin:1rem 0; font-size:.95rem; }
+  .exercice b { color:#b45309; font-family:'Segoe UI',sans-serif; font-size:.8rem; letter-spacing:.06em; text-transform:uppercase; }
+  .script { background:#f4f4f4; border-radius:10px; padding:1rem 1.2rem; margin:1rem 0; font-size:.94rem; font-family:'Segoe UI',sans-serif; }
+  .script .qui { color:var(--teal); font-weight:700; }
+  .points { background:#f7faf9; border:1px dashed #9ec5ba; border-radius:10px; padding:1rem 1.3rem; margin:1.2rem 0 0; }
+  .points b { font-family:'Segoe UI',sans-serif; font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; color:var(--teal); }
+  .points li { font-size:.94rem; }
+
+  .checklist { background:#fff; border:1px solid #dce7e3; border-radius:14px; padding:2rem 2.2rem; margin:2.2rem 0; }
+  .checklist h2 { font-family:'Segoe UI',sans-serif; color:var(--dark); margin-bottom:1rem; }
+  .checklist li { list-style:none; padding:.55rem 0; border-bottom:1px solid #eef3f1; font-size:.97rem; }
+  .checklist input { margin-right:.7rem; accent-color:var(--teal); transform:scale(1.15); }
+
+  .buy { background:linear-gradient(135deg,#0b2b24,#0d9488); color:#fff; border-radius:16px; padding:2rem 2.2rem; text-align:center; margin:2.5rem 0; }
+  .buy h2 { font-family:'Segoe UI',sans-serif; font-size:1.3rem; margin-bottom:.5rem; }
+  .buy p { opacity:.92; margin-bottom:1.2rem; font-size:.97rem; }
+  .buy .price { font-size:2rem; font-weight:800; font-family:'Segoe UI',sans-serif; margin-bottom:1rem; }
+  .buy a { display:inline-block; background:#fff; color:var(--dark); font-family:'Segoe UI',sans-serif; font-weight:700; text-decoration:none; padding:.9rem 2.2rem; border-radius:999px; }
+
+  .footer { text-align:center; font-family:'Segoe UI',sans-serif; font-size:.85rem; color:#6d8a82; margin-top:2rem; }
+  .footer a { color:var(--teal); }
+
+  @media print {
+    body { background:#fff; }
+    header.top, .buy, .footer { display:none; }
+    .cover { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    .module, .box, .checklist { break-inside:avoid; border-color:#ccc; }
+    .exemple, .exercice { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <div class="logo">Confiance<span> Gen&nbsp;Z</span></div>
+  <div><a href="index.html">← Retour au site</a> · <a href="vente.html">Commander la formation</a></div>
+</header>
+
+<div class="cover">
+  <h1>La confiance au travail<br>pour la génération Z</h1>
+  <p class="promesse">Promesse mesurable : à la fin de cette formation, vous savez formuler votre valeur, prendre la parole en réunion, demander de l'aide, poser vos limites, négocier vos conditions, recevoir un feedback sans vous effondrer — et vous avez un plan d'action écrit sur 90 jours pour le mettre en pratique. Vous passez de « je doute de moi » à « je sais où je vais et je sais le dire ».</p>
+  <div class="meta">
+    <span><b>Format</b> : pack PDF, 7 modules, ~5 h de lecture + exercices</span>
+    <span><b>Cible</b> : jeunes professionnels 20-30 ans (premier emploi, stage, alternance, jeunes diplômés)</span>
+    <span><b>Prérequis</b> : aucun — juste un carnet et 30 minutes par jour</span>
+    <span><b>Prix</b> : 27 € (accès à vie, mises à jour incluses)</span>
+  </div>
+</div>
+
+<div class="box">
+  <h2>Pourquoi cette formation existe</h2>
+  <p>La confiance des jeunes professionnels au travail a <strong>chuté de 20 points en un an</strong> (source : Inc.com, 2026). Ce n'est pas une impression : c'est un phénomène mesuré. La génération Z arrive avec des compétences réelles — souvent supérieures à celles des générations précédentes sur le numérique, l'adaptation, la diversité — mais elle encaisse, dès les premières semaines, un choc : le monde du travail ne fonctionne pas comme l'école, ni comme les réseaux sociaux. Le doute s'installe. Et le doute se paie : salaires sous-négociés, idées tues en réunion, aides jamais demandées, burnout silencieux.</p>
+  <p>La bonne nouvelle, c'est que la confiance n'est <strong>pas un trait de caractère</strong> : c'est une compétence, un muscle. Elle se construit avec des méthodes, des scripts et de la répétition. C'est exactement ce que contient cette formation : des méthodes issues de la psychologie du travail (sécurité psychologique, feedback SBI, méthode DESC, esprit de croissance), traduites en actions concrètes pour un jeune pro.</p>
+</div>
+
+<!-- ================= MODULE 1 ================= -->
+<div class="module">
+  <div class="mnum">Module 1</div>
+  <h2>Comprendre la crise de confiance Gen Z</h2>
+
+  <h3>Leçon 1 — Ce qui s'est réellement passé</h3>
+  <p>La chute des 20 points documentée par Inc.com n'a pas une cause unique. Les chercheurs identifient trois forces qui se cumulent :</p>
+  <ul>
+    <li><strong>L'école évalue, l'entreprise juge.</strong> À l'école, on est noté sur ce qu'on sait. En entreprise, on est évalué sur ce qu'on fait — et surtout sur ce qu'on ose faire. Le jeune pro qui attendait une note obtient un silence, et interprète ce silence comme un échec.</li>
+    <li><strong>La comparaison permanente.</strong> Les réseaux sociaux ont normalisé l'exposition des réussites. Un jeune pro qui démarre se compare à des pairs qui « réussissent » — en oubliant que personne ne publie ses débuts laborieux.</li>
+    <li><strong>Le manque de feedback structuré.</strong> Le monde du travail donne moins de feedback que l'école, et il le donne moins bien. Sans retour régulier, l'esprit comble le vide… par du négatif. C'est le mécanisme du doute : <em>pas de nouvelles = mauvaises nouvelles</em>.</li>
+  </ul>
+  <p>Conséquence opérationnelle : le jeune pro développe ce que la psychologie appelle le <strong>syndrome de l'imposteur</strong> — la sensation d'être « pris en flagrant délit d'incompétence », malgré des preuves du contraire. Il affecte plus de 70 % des professionnels à un moment de leur carrière, mais il frappe plus fort au premier emploi, parce qu'on n'a pas encore de dossier de preuves personnelles.</p>
+
+  <h3>Leçon 2 — La confiance est un muscle, pas un don</h3>
+  <p>La recherche (Bandura, théorie de l'auto-efficacité) est claire : la confiance se construit par quatre voies, dans cet ordre d'efficacité :</p>
+  <ol>
+    <li><strong>Les expériences de maîtrise</strong> : réussir des tâches de difficulté croissante. C'est de loin le levier le plus puissant.</li>
+    <li><strong>L'apprentissage vicariant</strong> : voir des pairs « comme moi » réussir. D'où l'importance des collègues et des témoignages.</li>
+    <li><strong>La persuasion verbale</strong> : des retours encourageants et précis de la part de personnes crédibles.</li>
+    <li><strong>Les états physiologiques</strong> : gérer le stress, le sommeil, l'énergie — un corps épuisé produit un mental qui doute.</li>
+  </ol>
+  <p>Traduction pratique : <strong>on ne « devient pas confiant », on accumule des preuves.</strong> Chaque exercice de cette formation est conçu pour produire une preuve petite mais réelle, que vous consignerez dans votre dossier de preuves (module 2).</p>
+
+  <div class="exemple"><b>Exemple réel</b><br>Léa, 23 ans, alternante en marketing, se taisait en réunion « parce que les autres savent ». Son manager lui a confié une tâche d'analyse de données, seule, avec un délai clair. Elle l'a réussie, puis a dû la présenter. La présentation l'a terrifiée, mais la tâche réussie a créé la première preuve. Six mois plus tard, elle anime seule le point hebdomadaire. Rien de « magique » : une suite de petites preuves, chacune un peu plus grande que la précédente.</div>
+
+  <h3>Leçon 3 — L'écart entre tes attentes et la réalité du travail</h3>
+  <p>Une grande partie du choc vient d'un malentendu. L'école récompense la performance individuelle ; l'entreprise récompense la <strong>contribution utile</strong>. C'est différent. Un exemple : en cours, poser une question « bête » peut coûter des points d'image. En entreprise, ne pas poser une question coûte des heures de travail faux. Le jeune pro qui garde ses questions pour lui n'est pas modeste : il est lent.</p>
+  <p>Autre malentendu : le travail n'est pas un examen permanent. Les managers ne notent pas chaque phrase. Ils remarquent la régularité, la fiabilité, la progression. Comprendre cela détend : <strong>personne ne vous juge phrase par phrase</strong>. On vous juge sur des semaines, des mois — et on juge surtout votre capacité à vous améliorer.</p>
+
+  <div class="exercice"><b>Exercice 1.1 — Votre journal des preuves</b><br>
+  Ouvrez un document intitulé « Mes preuves ». Pendant toute la formation, notez-y, chaque jour, <strong>une chose que vous avez faite et qui a fonctionné</strong>, même minuscule (« j'ai répondu à un email compliqué », « j'ai osé demander une précision »). Une ligne par jour suffit. À la fin des 7 modules, vous aurez un dossier de preuves réel — l'antidote direct au syndrome de l'imposteur.</div>
+
+  <div class="exercice"><b>Exercice 1.2 — La carte de vos déclencheurs</b><br>
+  Listez les 5 situations professionnelles qui vous font le plus douter (ex. : parler en réunion, demander un délai, négocier, appeler un client, présenter devant la direction). Pour chacune, notez la sensation physique (cœur, mains, gorge) et la pensée automatique (« je vais dire une bêtise »). Vous réutiliserez cette carte dans les modules 3 à 5 — c'est votre terrain d'entraînement personnel.</div>
+
+  <div class="points"><b>Points clés</b>
+    <ul>
+      <li>La chute des 20 points est un phénomène documenté, pas un ressenti : le doute a des causes identifiables.</li>
+      <li>Le syndrome de l'imposteur est massif et se combat avec des preuves, pas avec des encouragements vagues.</li>
+      <li>La confiance se construit dans l'ordre : maîtrise → modèles → encouragements → énergie.</li>
+      <li>Le travail juge la contribution et la progression, pas chaque phrase.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ================= MODULE 2 ================= -->
+<div class="module">
+  <div class="mnum">Module 2</div>
+  <h2>Se connaître et formuler sa valeur</h2>
+
+  <h3>Leçon 1 — L'inventaire de compétences (et non le CV)</h3>
+  <p>Le doute commence par une phrase : « je ne sais rien faire d'utile ». C'est faux, mais tant que vous n'avez pas la liste sous les yeux, votre cerveau vous croit. L'inventaire que vous allez construire n'est pas un CV : c'est une <strong>base de données de vos preuves</strong>, classées par compétence.</p>
+  <p>Méthode : prenez trois colonnes. Colonne 1 — les <strong>compétences techniques</strong> (logiciels, méthodes, langues, outils : Excel, Figma, SQL, anglais…). Colonne 2 — les <strong>compétences transférables</strong> (organiser, expliquer, négocier, résumer, gérer un imprévu, travailler en équipe — celles qui valent dans tous les métiers). Colonne 3 — les <strong>qualités contextuelles</strong> (fiabilité, curiosité, vitesse d'apprentissage, calme sous pression). Pour chaque ligne, ajoutez une preuve : « Organiser — j'ai coordonné le projet de fin d'études à 5 personnes ». Pas de preuve, pas de ligne : c'est la règle.</p>
+
+  <h3>Leçon 2 — Le langage de la valeur</h3>
+  <p>Le plus gros déficit de langage des jeunes pros n'est pas le vocabulaire : c'est la <strong>structure</strong>. Quand on vous demande « qu'avez-vous fait ? », vous répondez par une liste de tâches (« j'ai fait des slides, j'ai envoyé des mails »). Un pro répond par une <strong>structure résultat</strong> : contexte → action → résultat mesurable.</p>
+  <div class="script">
+    <span class="qui">Formule STAR appliquée :</span><br>
+    <strong>S</strong>ituation : « L'équipe perdait 2 h par semaine à ressaisir les commandes. »<br>
+    <strong>T</strong>âche : « J'ai proposé d'automatiser la saisie. »<br>
+    <strong>A</strong>ction : « J'ai construit un fichier avec formules et contrôles d'erreur, et formé les 3 collègues. »<br>
+    <strong>R</strong>ésultat : « Gain mesuré : 2 h par semaine, zéro erreur de saisie depuis 3 mois. »
+  </div>
+  <p>Entraînez-vous à reformuler <strong>chaque</strong> de vos acquis en STAR. C'est cette structure que les managers et les recruteurs entendent comme « professionnel ». Ce n'est pas du blabla : c'est rendre votre travail visible et mesurable — la définition même de la valeur perçue.</p>
+
+  <h3>Leçon 3 — Remplacer « je ne sais pas » par « je peux apprendre »</h3>
+  <p>Carol Dweck a montré que la différence entre ceux qui progressent et ceux qui plafonnent tient à une croyance : l'intelligence est-elle fixe ou malléable ? En pratique, cela se joue dans trois phrases à bannir et leurs remplaçantes :</p>
+  <ul>
+    <li>« Je ne sais pas faire ça » → <strong>« Je ne l'ai jamais fait, mais voici comment je vais l'apprendre »</strong> (et proposez un délai).</li>
+    <li>« Je suis nul en… » → <strong>« Je n'ai pas encore de méthode pour… »</strong> — le mot « encore » change tout.</li>
+    <li>« C'est trop dur pour moi » → <strong>« C'est dur, donc je vais le découper en petites étapes »</strong>.</li>
+  </ul>
+  <p>Attention : ce n'est pas de l'auto-persuasion naïve. C'est une stratégie de <strong>crédibilité</strong> : un manager préfère toujours un collaborateur qui sait dire « je vais l'apprendre, voici comment » à un collaborateur qui prétend savoir et se plante. La première posture inspire confiance ; la seconde la détruit.</p>
+
+  <div class="exemple"><b>Exemple réel</b><br>Yanis, 24 ans, premier poste en support client. On lui demande de faire un rapport mensuel sur Excel — il ne connaît que les bases. Il aurait pu dire « je ne sais pas faire de tableaux croisés ». Il répond : « Je ne les maîtrise pas encore ; donnez-moi une semaine, je me forme, et je vous montre une première version vendredi. » Il a tenu le délai, le rapport est devenu sa signature, et on lui a confié les dashboards. Le manager l'a dit lui-même : « Ce qui m'a convaincu, c'est le "encore" et le délai. »</div>
+
+  <div class="exercice"><b>Exercice 2.1 — L'inventaire complet</b><br>
+  Remplissez les trois colonnes (technique / transférable / contextuelle) avec au moins 15 lignes, chacune avec sa preuve. Gardez ce document : il sera la matière première de votre négociation salariale (module 4) et de votre plan 90 jours (module 7).</div>
+
+  <div class="exercice"><b>Exercice 2.2 — Votre pitch de 60 secondes</b><br>
+  Rédigez puis enregistrez (audio) une réponse de 60 secondes à : « Présentez-vous et dites-moi ce que vous savez faire ». Structure : qui vous êtes (1 phrase) → votre meilleure compétence avec sa preuve STAR (2 phrases) → ce que vous cherchez à accomplir maintenant (1 phrase). Réécoutez-vous : ce qui vous semble « prétentieux » à l'écoute est en réalité votre niveau de valeur. C'est normal — c'est exactement le muscle que l'on travaille.</div>
+
+  <div class="points"><b>Points clés</b>
+    <ul>
+      <li>La valeur ne se ressent pas, elle se liste : l'inventaire avec preuves est votre antidote n°1.</li>
+      <li>Toute réalisation se raconte en STAR : situation, tâche, action, résultat mesurable.</li>
+      <li>« Je ne sais pas encore » + délai = crédibilité ; « je sais » faux = perte de confiance.</li>
+      <li>L'auto-évaluation honnête (avec preuves) est plus forte que l'auto-dévalorisation ou l'auto-promotion vide.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ================= MODULE 3 ================= -->
+<div class="module">
+  <div class="mnum">Module 3</div>
+  <h2>Prendre la parole sans trembler</h2>
+
+  <h3>Leçon 1 — La micro-prise de parole quotidienne</h3>
+  <p>Le plus grand mythe sur la prise de parole : il faudrait « être à l'aise ». Faux. Les orateurs efficaces ne sont pas à l'aise — ils ont un <strong>protocole</strong> qui fonctionne même quand ils sont stressés. Et la meilleure façon de construire ce protocole, c'est la micro-prise de parole : des interventions courtes, régulières, à faible risque.</p>
+  <p>La règle des 3 niveaux, à pratiquer dans cet ordre :</p>
+  <ol>
+    <li><strong>Niveau 1 (sécurité)</strong> : poser une question de clarification en réunion. « Juste pour être sûre de bien comprendre : on parle bien du lot 2 ? » Risque quasi nul, valeur réelle.</li>
+    <li><strong>Niveau 2 (contribution)</strong> : ajouter une information que vous détenez. « Sur ce point, j'ai vu dans le dossier que le chiffre de mars était de 8 % — ça peut aider. »</li>
+    <li><strong>Niveau 3 (position)</strong> : donner votre avis structuré. « Je suis plutôt d'accord avec l'option B, parce que… et je proposerais de tester sur 2 semaines. »</li>
+  </ol>
+  <p>Objectif : <strong>une intervention par réunion, au minimum</strong>. La régularité bat l'intensité : 10 interventions de 20 secondes valent mieux qu'un discours de 10 minutes que vous n'oserez jamais faire.</p>
+
+  <h3>Leçon 2 — La méthode 3-2-1 pour structurer à chaud</h3>
+  <p>Le stress détruit la structure : on parle vite, on digresse, on regrette. La méthode 3-2-1 remplace le vide par un squelette instantané :</p>
+  <ul>
+    <li><strong>3</strong> : annoncez 3 points maximum. « Je vois trois choses à regarder : le délai, le budget, et qui pilote. »</li>
+    <li><strong>2</strong> : donnez 2 exemples ou preuves pour étayer le point le plus important.</li>
+    <li><strong>1</strong> : terminez par 1 question ou 1 décision à prendre. « Donc ma question : on valide le délai, oui ou non ? »</li>
+  </ul>
+  <p>Le 3-2-1 fonctionne parce qu'il plafonne votre effort : vous n'avez pas à être brillant, juste à être <strong>complet en 60 secondes</strong>. Et les managers adorent les gens qui terminent par une décision : c'est ce qui fait avancer la réunion.</p>
+
+  <h3>Leçon 3 — Gérer le trac, le débit et la voix</h3>
+  <p>Le trac est physiologique : adrénaline, cœur qui s'accélère, mains moites. Trois techniques validées :</p>
+  <ul>
+    <li><strong>La respiration 4-6</strong> : inspirez 4 secondes, expirez 6 secondes, trois fois, juste avant de parler. L'expiration longue active le système nerveux parasympathique (frein) et fait redescendre la fréquence cardiaque. C'est le geste le plus efficace, et il est invisible.</li>
+    <li><strong>Le ralentissement conscient</strong> : sous stress, on parle 30 % trop vite. Avant de commencer, comptez 2 secondes de silence. Entre chaque point du 3-2-1, respirez. Le silence qui vous semble « gênant » dure en réalité moins d'une seconde pour l'auditoire — et il vous rend plus crédible, pas moins.</li>
+    <li><strong>L'ancrage physique</strong> : pieds au sol, poids réparti, épaules basses. La posture n'est pas un détail cosmétique : le corps envoie des signaux au cerveau (la « posture de puissance » d'Amy Cuddy) qui réduisent le cortisol, l'hormone du stress.</li>
+  </ul>
+
+  <div class="exemple"><b>Exemple réel</b><br>Mehdi, 25 ans, développeur, muet en réunion depuis 4 mois. Son plan : niveau 1 pendant deux semaines (une question de clarification par réunion, préparée à l'avance dans son carnet), puis niveau 2. À la sixième semaine, lors d'une réunion bloquée, il a sorti un 3-2-1 sur le choix de l'outil. La réunion a avancé grâce à sa question finale. Son manager lui a proposé d'animer le prochain point technique. Il n'a jamais « guéri » du trac — il a un protocole qui marche avec.</div>
+
+  <div class="exercice"><b>Exercice 3.1 — Le contrat de réunion</b><br>
+  Pour chacune de vos 4 prochaines réunions, écrivez à l'avance : une question de niveau 1 (ou 2, ou 3) que vous vous engagez à poser. Après la réunion, notez dans votre journal des preuves ce qui s'est passé — y compris si vous ne l'avez pas posée, et pourquoi. Le simple fait de préparer change déjà votre posture.</div>
+
+  <div class="exercice"><b>Exercice 3.2 — L'entraînement 3-2-1</b><br>
+  Choisissez un sujet que vous maîtrisez (votre stage, votre projet, un hobby). Rédigez un 3-2-1 de 60 secondes : 3 points, 2 exemples, 1 question. Enregistrez-vous, écoutez, recommencez jusqu'à ce que vous teniez 60 secondes sans digression. Puis répétez avec un sujet que vous maîtrisez MOINS — c'est là que le 3-2-1 devient un réflexe.</div>
+
+  <div class="points"><b>Points clés</b>
+    <ul>
+      <li>Une intervention par réunion, même minuscule, bat un grand discours jamais prononcé.</li>
+      <li>Le 3-2-1 (3 points, 2 preuves, 1 décision) structure à chaud, sous stress.</li>
+      <li>Le trac se gère physiologiquement : respiration 4-6, ralentissement, ancrage.</li>
+      <li>Le silence que vous percevez comme gênant est perçu par les autres comme de la maîtrise.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ================= MODULE 4 ================= -->
+<div class="module">
+  <div class="mnum">Module 4</div>
+  <h2>Demander, refuser, négocier</h2>
+
+  <h3>Leçon 1 — Demander de l'aide (le réflexe le plus rentable)</h3>
+  <p>Statistique brutale : les jeunes pros qui demandent de l'aide rapidement sont <strong>plus performants</strong> que ceux qui tentent de tout résoudre seuls. Pourquoi ? Parce que le temps passé à « essayer de comprendre » est du temps volé à l'apprentissage et à la production. Pourtant, demander est vécu comme un aveu de faiblesse. C'est l'inverse : dans une organisation, <strong>demander avec méthode est un signe de professionnalisme</strong>.</p>
+  <p>La méthode pour demander sans s'exposer :</p>
+  <ol>
+    <li><strong>Cherchez d'abord</strong> : 15 minutes de recherche personnelle (documentation, collègues, historique). Dites-le : « J'ai cherché dans la doc et regardé les trois derniers dossiers. »</li>
+    <li><strong>Demandez avec un cadre</strong> : « J'ai besoin de 10 minutes sur ce point précis. Voici ce que j'ai compris, voici ce qui bloque. »</li>
+    <li><strong>Proposez une solution partielle</strong> : « J'ai deux options en tête, laquelle privilégieriez-vous ? » — vous demandez un arbitrage, pas un sauvetage.</li>
+    <li><strong>Notez et remerciez</strong> : la réponse écrite devient votre apprentissage ; le remerciement devient votre réputation.</li>
+  </ol>
+
+  <h3>Leçon 2 — Poser ses limites (la méthode DESC)</h3>
+  <p>Le jeune pro surchargé dit « oui » à tout, par peur de décevoir — puis craque, ou livre du travail médiocre. Poser une limite n'est pas un conflit : c'est une <strong>information professionnelle</strong>. La méthode DESC, issue de la gestion de conflit, donne le script :</p>
+  <div class="script">
+    <span class="qui">D</span>écrire les faits : « J'ai déjà trois livrables cette semaine : le rapport, la présentation et la saisie. »<br>
+    <span class="qui">E</span>xprimer l'impact : « Si j'ajoute cette demande, je vais devoir décaler la présentation, ou livrer la saisie avec des risques d'erreur. »<br>
+    <span class="qui">S</span>uggérer une alternative : « Je peux le faire la semaine prochaine, ou je peux livrer une version simplifiée vendredi. »<br>
+    <span class="qui">C</span>onclure par un accord : « Qu'est-ce qui vous convient le mieux ? »
+  </div>
+  <p>Notez ce que DESC ne fait pas : il ne dit pas « non » frontalement, il ne se plaint pas, il ne menace pas. Il transforme votre refus en <strong>proposition de priorisation</strong> — exactement ce qu'un manager attend d'un professionnel qui respecte ses engagements.</p>
+
+  <h3>Leçon 3 — Négocier son salaire et ses conditions</h3>
+  <p>La négociation salariale est le moment où le manque de confiance coûte le plus cher : les études montrent que ne pas négocier son premier salaire représente des dizaines de milliers d'euros de perte sur une carrière (l'effet d'ancrage du premier salaire). Trois règles :</p>
+  <ul>
+    <li><strong>Règle 1 — Ancrez avec une fourchette issue du marché.</strong> Avant tout entretien, collectez 3 à 5 données de marché (offres, études salariales, réseaux). Votre fourchette se justifie par des sources, pas par un ressenti : « Selon les données du marché pour ce poste et cette expérience, la fourchette se situe entre X et Y. »</li>
+    <li><strong>Règle 2 — Négociez le package, pas seulement le brut.</strong> Télétravail, formation, jours, tickets, variable, titre. Si le salaire est verrouillé, la formation ou le télétravail ne le sont souvent pas. « Je comprends que le brut est fixé. Peut-on alors prévoir un budget formation de X € par an ? »</li>
+    <li><strong>Règle 3 — Utilisez votre inventaire, jamais votre besoin.</strong> Vous ne négociez pas parce que « vous avez besoin d'argent » : vous négociez parce que votre valeur est documentée (module 2). La différence est dans la phrase : « Voici ce que j'apporte » plutôt que « j'aimerais gagner plus ».</li>
+  </ul>
+
+  <div class="exemple"><b>Exemple réel</b><br>Sarah, 24 ans, embauchée comme assistante marketing. L'offre initiale : 28 000 €. Elle a préparé trois données de marché, puis a répondu : « Merci pour cette proposition. D'après mes recherches sur des postes équivalents, la fourchette se situe plutôt entre 30 000 et 33 000 €. Par ailleurs, j'apporte la gestion du contenu et l'automatisation des emails, qui n'étaient pas dans la fiche de poste. Peut-on regarder le brut, ou à défaut un budget formation et deux jours de télétravail supplémentaires ? » Résultat : 30 500 € + budget formation. La négociation a duré 4 minutes. Le recruteur l'a dit : « J'ai respecté la démarche. »</div>
+
+  <div class="exercice"><b>Exercice 4.1 — Votre script de demande d'aide</b><br>
+  Prenez un sujet professionnel qui vous bloque actuellement. Écrivez votre demande complète avec le cadre en 4 étapes (recherche faite, point précis, solution partielle, arbitrage). Si vous osez, faites-la réellement cette semaine — et notez le résultat dans votre journal des preuves.</div>
+
+  <div class="exercice"><b>Exercice 4.2 — La négociation simulée</b><br>
+  Écrivez votre script de négociation pour votre prochain entretien ou point annuel : fourchette avec 3 sources, package alternatif (2 éléments), et votre meilleure preuve STAR. Entraînez-vous à voix haute 3 fois. La simulation est le meilleur prédicteur de la performance réelle en négociation.</div>
+
+  <div class="points"><b>Points clés</b>
+    <ul>
+      <li>Demander avec méthode (recherche + cadre + arbitrage) est un signe de professionnalisme.</li>
+      <li>DESC transforme le refus en proposition de priorisation — zéro conflit.</li>
+      <li>Le salaire se négocie avec des données de marché, jamais avec son besoin.</li>
+      <li>Le package (formation, télétravail, jours) est souvent plus flexible que le brut.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ================= MODULE 5 ================= -->
+<div class="module">
+  <div class="mnum">Module 5</div>
+  <h2>Gérer le feedback et l'échec</h2>
+
+  <h3>Leçon 1 — Le feedback est une donnée, pas un verdict</h3>
+  <p>Le jeune pro reçoit une critique et entend : « je suis nul ». Le professionnel aguerri reçoit la même critique et entend : « il y a une information sur mon travail, qu'est-ce que j'en fais ? ». La différence est une <strong>compétence de décodage</strong>, et elle s'apprend.</p>
+  <p>À la réception d'un feedback, trois questions à se poser systématiquement :</p>
+  <ol>
+    <li><strong>Quel est le fait ?</strong> Séparez le comportement observé (« le rapport avait 3 erreurs de calcul ») du jugement (« tu es négligent »). On ne peut corriger que des faits.</li>
+    <li><strong>Quelle est la source ?</strong> Un feedback est un signal, pas la vérité. La source est-elle compétente sur ce point ? A-t-elle vu le travail ? Est-elle bienveillante ? Un feedback de quelqu'un qui n'a pas vu votre travail est une opinion, pas un feedback.</li>
+    <li><strong>Quelle est l'action ?</strong> Que ferais-je concrètement différemment la prochaine fois ? Si aucune action n'est possible, le feedback est à archiver, pas à intérioriser.</li>
+  </ol>
+
+  <h3>Leçon 2 — La méthode SBI pour décoder et répondre</h3>
+  <p>Le modèle SBI (Situation-Behavior-Impact), utilisé par les équipes RH du monde entier, vous donne la grille pour <strong>demander</strong> un feedback précis et pour <strong>répondre</strong> sans défense :</p>
+  <ul>
+    <li><strong>Situation</strong> : « Peux-tu me parler de la présentation de mardi ? »</li>
+    <li><strong>Comportement</strong> : « Qu'as-tu observé précisément ? » — insistez pour des faits : « J'ai parlé trop vite ? J'ai sauté des étapes ? »</li>
+    <li><strong>Impact</strong> : « Quel effet cela a-t-il eu sur toi / sur l'équipe / sur le client ? »</li>
+  </ul>
+  <p>La réponse type qui désamorce toute défense : <strong>« Merci, je note. Peux-tu me donner un exemple précis ? »</strong> Puis, après traitement : « Voici ce que j'ai compris et ce que je vais changer : … Est-ce que ça répond à ta remarque ? » Vous transformez une conversation désagréable en échange professionnel, et vous gagnez une réputation de maturité — la qualité n°1 que les managers citent pour la promotion.</p>
+
+  <h3>Leçon 3 — L'échec comme donnée d'entraînement</h3>
+  <p>La culture de l'école punit l'erreur ; la culture de l'entreprise la tolère — à condition qu'elle soit <strong>répétée une seule fois</strong>. L'erreur est une donnée : elle vous dit quoi ajuster. La seule erreur inexcusable est celle qui n'a produit aucun apprentissage.</p>
+  <p>Le rituel des équipes qui progressent : la <strong>revue d'erreur</strong>, 15 minutes après tout échec significatif :</p>
+  <ol>
+    <li>Quel était l'objectif ?</li>
+    <li>Qu'est-ce qui s'est réellement passé (faits, pas jugements) ?</li>
+    <li>Quelle est la cause racine (manque d'info, de méthode, de vérification) ?</li>
+    <li>Quelle procédure empêchera la récidive ?</li>
+    <li>Qui dois-je informer, et que dois-je documenter ?</li>
+  </ol>
+  <p>Faites cette revue par écrit, même seule. Elle convertit la honte en apprentissage — et c'est exactement ce que la <strong>sécurité psychologique</strong> (le facteur n°1 des équipes performantes, selon le projet Aristote de Google) rend possible : l'erreur se dit, se traite, et ne se répète pas.</p>
+
+  <div class="exemple"><b>Exemple réel</b><br>Thomas, 23 ans, chargé de clientèle. Il envoie par erreur un devis avec un montant faux à un client important. Son premier réflexe : ne rien dire et espérer. Il choisit finalement d'informer son manager immédiatement, avec une proposition : prévenir le client, corriger, et ajouter une double vérification dans la procédure de devis. Le client a été prévenu, le devis corrigé, la procédure modifiée. Bilan : le client a gardé confiance (l'erreur corrigée vite se pardonne), et Thomas est devenu la personne de référence pour la fiabilité des devis. L'erreur a coûté une heure — la dissimulation aurait coûté le compte.</div>
+
+  <div class="exercice"><b>Exercice 5.1 — Décoder un ancien feedback</b><br>
+  Reprenez la critique la plus douloureuse que vous ayez reçue. Appliquez les trois questions (fait ? source ? action ?). Écrivez ce que vous en tirez aujourd'hui — et ce que vous auriez dû en tirer à l'époque. Cet exercice désamorce les vieux verdicts qui alimentent encore votre doute.</div>
+
+  <div class="exercice"><b>Exercice 5.2 — La revue d'erreur</b><br>
+  La prochaine fois que vous faites une erreur au travail (ou cette semaine, sur une erreur récente), menez la revue en 5 questions par écrit. Notez la procédure qui empêchera la récidive. Ajoutez la revue à votre journal des preuves : chaque revue terminée est une preuve de maturité.</div>
+
+  <div class="points"><b>Points clés</b>
+    <ul>
+      <li>Un feedback se décode : fait / source / action. On ne corrige que des faits.</li>
+      <li>« Merci, peux-tu me donner un exemple précis ? » désamorce la défense et gagne la réputation.</li>
+      <li>L'erreur est une donnée d'entraînement ; la revue d'erreur en 5 questions la transforme en procédure.</li>
+      <li>La sécurité psychologique (dire l'erreur vite) est le facteur n°1 des équipes performantes.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ================= MODULE 6 ================= -->
+<div class="module">
+  <div class="mnum">Module 6</div>
+  <h2>Construire sa légitimité et son réseau</h2>
+
+  <h3>Leçon 1 — Le mentor et le sponsor</h3>
+  <p>Deux personnes différentes font votre carrière :</p>
+  <ul>
+    <li><strong>Le mentor</strong> vous conseille : il vous écoute, partage son expérience, vous évite des erreurs. On choisit un mentor pour sa sagesse et sa disponibilité.</li>
+    <li><strong>Le sponsor</strong> vous défend : il parle de vous dans les réunions où vous n'êtes pas, il propose votre nom pour les projets visibles, il ouvre les portes. On choisit un sponsor pour son influence — et on le « mérite » en produisant des résultats dont il peut se faire le relais.</li>
+  </ul>
+  <p>Le piège du jeune pro : chercher un mentor (rassurant) et négliger le sponsor (exposant). Or c'est le sponsor qui fait la carrière. Comment attirer un sponsor sans « faire du réseautage » au sens vide du terme ? <strong>En rendant votre travail impossible à ignorer</strong> : des livrables fiables, des synthèses claires, des propositions d'amélioration chiffrées. Les sponsors se présentent aux personnes qui leur donnent des raisons de les présenter.</p>
+
+  <h3>Leçon 2 — Être visible sans se surexposer</h3>
+  <p>La visibilité est un muscle asymétrique : le travail invisible ne compte pas dans la perception, mais la surexposition (parler sans arrêt, commenter tout, s'attribuer tout) détruit la crédibilité. La règle d'or : <strong>une visibilité proportionnée à une contribution</strong>.</p>
+  <p>Trois canaux de visibilité à faible risque :</p>
+  <ol>
+    <li><strong>Les synthèses écrites</strong> : après une réunion, un compte rendu clair avec décisions et prochaines étapes. Personne ne le fait bien ; tout le monde le remarque.</li>
+    <li><strong>Les améliorations documentées</strong> : « J'ai réduit le temps de préparation des devis de 20 % avec ce modèle — le voici. » Une amélioration mesurée vaut dix commentaires.</li>
+    <li><strong>Le partage de connaissances</strong> : une démo de 10 minutes, une fiche pratique, un point d'équipe. Vous n'avez pas besoin d'être expert : transmettre ce que vous venez d'apprendre est déjà une contribution.</li>
+  </ol>
+
+  <h3>Leçon 3 — Le réseau qui protège</h3>
+  <p>Le réseau n'est pas un carnet de contacts : c'est une <strong>assurance</strong>. Il protège contre les erreurs de casting, les périodes creuses, les reconversions — et il ouvre des portes quand le CV ne suffit plus. Construisez-le avec la méthode des 3 cercles :</p>
+  <ul>
+    <li><strong>Cercle 1 — vos pairs</strong> (collègues, promo, alumni) : relations horizontales, les plus durables. Une conversation par mois, un intérêt sincère.</li>
+    <li><strong>Cercle 2 — vos aînés</strong> (managers, experts, professeurs) : relation de transmission. Un contact tous les 2-3 mois, avec une question précise ou un point d'étape.</li>
+    <li><strong>Cercle 3 — l'extérieur</strong> (secteur, communautés, événements) : une présence légère mais régulière — un événement par mois, deux échanges pertinents, des gens que vous aidez sans contrepartie.</li>
+  </ul>
+  <p>La règle qui rend tout cela naturel : <strong>donnez avant de demander</strong>. Partagez une ressource, une introduction, un retour d'expérience. Le réseau fonctionne comme un compte bancaire : on ne retire que ce qu'on a déposé.</p>
+
+  <div class="exemple"><b>Exemple réel</b><br>Nadia, 25 ans, analyste data dans un grand groupe. Plutôt que d'attendre, elle a identifié un manager respecté dont l'équipe « galérait avec les tableaux de bord ». Elle a proposé une démo de 15 minutes de son modèle de reporting. La démo a plu, le manager l'a présentée à la direction comme « la personne qui modernise nos reportings », et six mois plus tard, elle a été mutée dans l'équipe qu'elle visait. Elle n'a pas « fait de réseau » : elle a rendu sa contribution visible au bon endroit. Le sponsor est venu à elle.</div>
+
+  <div class="exercice"><b>Exercice 6.1 — La carte des 3 cercles</b><br>
+  Dessinez vos 3 cercles et listez : 3 pairs, 2 aînés, 2 contacts extérieurs. Pour chacun, notez une action concrète des 30 prochains jours (un message, un café, une ressource partagée) — orientée « donner », pas « demander ».</div>
+
+  <div class="exercice"><b>Exercice 6.2 — Votre première synthèse publique</b><br>
+  Choisissez une réunion ou un projet récent. Rédigez une synthèse d'une page : décisions, prochaines étapes, points de vigilance. Proposez-la à votre manager « pour le gain de temps de l'équipe ». C'est votre première pierre de visibilité par la contribution.</div>
+
+  <div class="points"><b>Points clés</b>
+    <ul>
+      <li>Le mentor conseille, le sponsor défend — et le sponsor se gagne par des résultats visibles.</li>
+      <li>La visibilité doit être proportionnée à la contribution : synthèses, améliorations mesurées, partages.</li>
+      <li>Le réseau est une assurance à 3 cercles : pairs, aînés, extérieur.</li>
+      <li>On donne avant de demander : le réseau est un compte bancaire, pas un annuaire.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ================= MODULE 7 ================= -->
+<div class="module">
+  <div class="mnum">Module 7</div>
+  <h2>Le plan d'action 90 jours</h2>
+
+  <h3>Leçon 1 — La mécanique du plan 30/60/90</h3>
+  <p>Une formation qui ne produit pas de plan est un divertissement. Le plan 30/60/90 transforme les 6 premiers modules en calendrier :</p>
+  <ul>
+    <li><strong>Jours 1-30 — Consolider</strong> : terminer l'inventaire de compétences, tenir le journal des preuves quotidien, poser une question en chaque réunion (niveau 1), faire une demande d'aide cadrée par semaine, mener une revue d'erreur.</li>
+    <li><strong>Jours 31-60 — Pratiquer</strong> : passer au niveau 2-3 en réunion, tenir une conversation difficile avec DESC, demander un feedback SBI, livrer une amélioration documentée, activer le cercle 1 du réseau.</li>
+    <li><strong>Jours 61-90 — Exposer</strong> : faire une présentation ou une démo, proposer une synthèse de projet, lancer la négociation (salaire, conditions, nouveau périmètre), activer les cercles 2 et 3, écrire le bilan de vos 90 jours avec vos preuves.</li>
+  </ul>
+
+  <h3>Leçon 2 — Les indicateurs qui comptent</h3>
+  <p>On ne pilote pas la confiance au ressenti : on la pilote avec 5 indicateurs simples, relevés chaque semaine :</p>
+  <ol>
+    <li><strong>Interventions en réunion</strong> (nombre et niveau) — objectif : croissance lente et régulière.</li>
+    <li><strong>Demandes formulées</strong> (aide, feedback, arbitrage) — objectif : au moins 1 par semaine.</li>
+    <li><strong>Conversations difficiles tenues</strong> (limite posée, négociation, refus) — objectif : 1 par quinzaine.</li>
+    <li><strong>Preuves ajoutées au journal</strong> — objectif : 5 par semaine minimum.</li>
+    <li><strong>Énergie</strong> (1-10) — le carburant : sous 4/10, on dort et on réduit, on ne « force » pas.</li>
+  </ol>
+  <p>Règle d'interprétation : on regarde la <strong>tendance sur 4 semaines</strong>, jamais la journée. Une mauvaise semaine n'est pas une rechute : c'est une donnée.</p>
+
+  <h3>Leçon 3 — Gérer les rechutes (et elles viendront)</h3>
+  <p>La confiance n'est pas un état acquis : c'est un niveau qui fluctue. Les rechutes arrivent (projet difficile, feedback brutal, période de fatigue) et ne sont pas un échec de la méthode — elles sont <strong>prévues par la méthode</strong>. Le protocole de retour :</p>
+  <ol>
+    <li><strong>Reconnaître</strong> : « je suis en baisse » (le déni prolonge la rechute).</li>
+    <li><strong>Réduire à la base</strong> : revenir aux 2 fondamentaux — journal des preuves + une micro-intervention par réunion. Rien d'autre.</li>
+    <li><strong>Réactiver le corps</strong> : sommeil, marche, respiration 4-6. Un cerveau épuisé produit des pensées de défaite, pas des faits.</li>
+    <li><strong>Revenir au dossier</strong> : relire les 90 derniers jours de preuves. Le dossier ne ment pas, même quand l'humeur ment.</li>
+  </ol>
+  <p>La différence entre quelqu'un qui « a confiance » et quelqu'un qui « n'en a pas » n'est pas l'absence de doutes — c'est d'avoir un <strong>protocole pour les traverser</strong>.</p>
+
+  <div class="exemple"><b>Exemple réel</b><br>Hugo, 26 ans, a suivi une première formation de confiance à 22 ans. Six mois plus tard, un projet raté l'a renvoyé au doute complet. La différence avec ses collègues : il avait un protocole. Il a reconnu la baisse, réduit à la base (preuves + une question par réunion), et réactivé son sommeil. Neuf semaines plus tard, il a demandé — et obtenu — un entretien de repositionnement avec son manager, en s'appuyant sur son dossier de preuves. Il dit : « Je doute toujours. Mais maintenant, je sais quoi faire quand je doute. »</div>
+
+  <div class="exercice"><b>Exercice 7.1 — Rédigez votre plan 30/60/90</b><br>
+  Écrivez votre plan personnel : 3 objectifs par période (30/60/90), chacun avec une action concrète, un responsable (vous), et un indicateur. Utilisez le template du Kit RH si vous êtes en entreprise, ou un simple tableau. Ce document est votre livrable final : imprimez-le, affichez-le, cochez-le.</div>
+
+  <div class="exercice"><b>Exercice 7.2 — Le protocole de rechute personnalisé</b><br>
+  Écrivez votre protocole personnel en 4 étapes (reconnaître / réduire / réactiver / revenir au dossier), avec vos propres déclencheurs et vos propres ressources. Glissez-le dans votre carnet : c'est votre plan de secours, à sortir AVANT la prochaine baisse, pas après.</div>
+
+  <div class="points"><b>Points clés</b>
+    <ul>
+      <li>Le plan 30/60/90 transforme l'apprentissage en calendrier : consolider, pratiquer, exposer.</li>
+      <li>5 indicateurs hebdomadaires, lus sur 4 semaines : la tendance, pas la journée.</li>
+      <li>Les rechutes sont prévues par la méthode : reconnaître, réduire, réactiver, revenir au dossier.</li>
+      <li>La confiance durable = des preuves accumulées + un protocole de traversée des doutes.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ================= CHECKLIST FINALE ================= -->
+<div class="checklist">
+  <h2>✅ Checklist finale — avant de vous lancer</h2>
+  <ul>
+    <li><input type="checkbox"> J'ai terminé mon inventaire de compétences avec au moins 15 lignes, chacune avec sa preuve</li>
+    <li><input type="checkbox"> J'ai mon journal des preuves avec au moins 30 entrées (une par jour)</li>
+    <li><input type="checkbox"> J'ai mon pitch de 60 secondes enregistré et écouté</li>
+    <li><input type="checkbox"> J'ai posé au moins 4 questions en réunion (niveaux 1 puis 2)</li>
+    <li><input type="checkbox"> J'ai fait au moins 2 demandes d'aide cadrées (recherche + arbitrage)</li>
+    <li><input type="checkbox"> J'ai tenu au moins 1 conversation difficile avec DESC</li>
+    <li><input type="checkbox"> J'ai demandé et décodé un feedback avec la grille SBI</li>
+    <li><input type="checkbox"> J'ai mené ma revue d'erreur en 5 questions (au moins 1 fois)</li>
+    <li><input type="checkbox"> J'ai livré une amélioration documentée (chiffrée)</li>
+    <li><input type="checkbox"> J'ai activé mes 3 cercles de réseau (pairs, aînés, extérieur)</li>
+    <li><input type="checkbox"> J'ai rédigé mon plan 30/60/90 écrit et daté</li>
+    <li><input type="checkbox"> J'ai écrit mon protocole de rechute personnel</li>
+  </ul>
+  <p style="margin-top:1.2rem;font-size:.97rem;"><strong>Règle de sortie</strong> : vous n'avez pas besoin de tout cocher pour avoir réussi. Cochez 8 cases sur 12 en 90 jours : vous êtes en avance sur 90 % des professionnels. Le reste est en cours — et c'est précisément le muscle.</p>
+</div>
+
+<div class="buy">
+  <h2>La formation complète, c'est ce document — et bien plus</h2>
+  <p>Cette page est un aperçu complet de la structure. La version achetée ajoute : les corrigés détaillés de chaque exercice, 12 scripts supplémentaires (emails de demande, entretiens, relances), les tableaux de suivi imprimables et les mises à jour à vie.</p>
+  <div class="price">27 € — accès à vie</div>
+  <a href="vente.html#offre-formation">Commander la formation →</a>
+</div>
+
+<div class="footer">
+  © 2026 Confiance Gen Z — par El mouskito Studio · <a href="index.html">Retour au site</a> · <a href="kit-rh.html">Découvrir le Kit RH</a>
+</div>
+
+</div>
+</body>
+</html>

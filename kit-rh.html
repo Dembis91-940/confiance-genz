@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kit RH — Intégrer et faire grandir les jeunes pros (Confiance Gen Z)</title>
+<meta name="description" content="Kit RH complet pour les entreprises : 3 scripts d'atelier minute par minute, 20 questions d'entretien commentées, check-list d'intégration 30 jours, template de plan d'action. 79 €.">
+<style>
+  :root { --teal:#0d9488; --dark:#0b1f1b; --ink:#1c2b27; --amber:#b45309; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Segoe UI', system-ui, sans-serif; background:#eef3f1; color:var(--ink); line-height:1.7; }
+  .wrap { max-width:900px; margin:0 auto; padding:2.5rem 2rem 5rem; }
+
+  header.top { display:flex; justify-content:space-between; align-items:center; margin-bottom:2rem; }
+  .logo { font-weight:800; font-size:1.05rem; color:var(--dark); } .logo span { color:var(--teal); }
+  header.top a { color:var(--teal); text-decoration:none; font-size:.88rem; }
+
+  .cover { background:linear-gradient(135deg,#0b2b24,#0d9488); color:#fff; border-radius:18px; padding:2.8rem 2.6rem; margin-bottom:2.5rem; }
+  .cover h1 { font-size:clamp(1.7rem,4vw,2.4rem); line-height:1.25; margin-bottom:1rem; font-weight:800; }
+  .cover .promesse { font-size:1.05rem; line-height:1.7; opacity:.95; font-style:italic; margin-bottom:1.3rem; }
+  .cover .meta { display:flex; flex-wrap:wrap; gap:.5rem 1.4rem; font-size:.85rem; opacity:.9; }
+  .cover .meta b { font-weight:700; }
+
+  .box { background:#fff; border:1px solid #dce7e3; border-radius:14px; padding:1.5rem 1.7rem; margin:1.4rem 0; }
+  .box h2 { font-size:1.05rem; color:var(--dark); margin-bottom:.5rem; }
+  .box p { font-size:.97rem; }
+
+  .part { background:#fff; border:1px solid #dce7e3; border-left:5px solid var(--teal); border-radius:14px; padding:2rem 2.2rem; margin:2.2rem 0; }
+  .part .pnum { font-size:.8rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--teal); }
+  .part h2 { font-size:1.4rem; color:var(--dark); margin:.2rem 0 1rem; }
+  .part h3 { font-size:1.05rem; color:var(--dark); margin:1.4rem 0 .5rem; }
+  .part p { margin-bottom:.9rem; font-size:.97rem; }
+  .part ul, .part ol { padding-left:1.5rem; margin-bottom:.9rem; }
+  .part li { margin:.4rem 0; font-size:.96rem; }
+
+  .atelier { background:#f0faf7; border:1px solid #bfe8df; border-radius:12px; padding:1.4rem 1.6rem; margin:1.2rem 0; }
+  .atelier h4 { color:var(--dark); font-size:1rem; margin-bottom:.4rem; }
+  .atelier .objectif { font-size:.9rem; color:#25655b; margin-bottom:.8rem; }
+  .atelier table { width:100%; border-collapse:collapse; font-size:.9rem; background:#fff; border-radius:8px; overflow:hidden; }
+  .atelier th { background:var(--teal); color:#fff; text-align:left; padding:.55rem .8rem; font-size:.82rem; }
+  .atelier td { border:1px solid #dce7e3; padding:.55rem .8rem; vertical-align:top; }
+  .atelier td:first-child { white-space:nowrap; font-weight:600; color:var(--teal); width:90px; }
+  .atelier .matos { font-size:.85rem; color:#25655b; margin-top:.6rem; }
+
+  .q { border-bottom:1px solid #eef3f1; padding:.9rem 0; }
+  .q .qq { font-weight:700; color:var(--dark); font-size:.97rem; }
+  .q .pourquoi { font-size:.88rem; color:#4c6f68; margin-top:.3rem; }
+  .q .pourquoi b { color:var(--teal); }
+
+  .check-item { display:flex; align-items:flex-start; gap:.8rem; padding:.75rem 0; border-bottom:1px solid #eef3f1; }
+  .check-item input { margin-top:.3rem; accent-color:var(--teal); transform:scale(1.2); }
+  .check-item .txt { flex:1; }
+  .check-item .txt b { display:block; font-size:.96rem; }
+  .check-item .txt span { font-size:.85rem; color:#4c6f68; }
+  .check-item .qui { font-size:.75rem; font-weight:700; color:var(--teal); background:#e6f5f1; border-radius:999px; padding:.15rem .7rem; white-space:nowrap; }
+
+  table.plan { width:100%; border-collapse:collapse; font-size:.9rem; background:#fff; border-radius:8px; overflow:hidden; margin:.8rem 0 1.2rem; }
+  table.plan th { background:var(--dark); color:#fff; text-align:left; padding:.55rem .8rem; font-size:.82rem; }
+  table.plan td { border:1px solid #dce7e3; padding:.55rem .8rem; vertical-align:top; }
+  table.plan td:first-child { font-weight:600; color:var(--teal); width:120px; }
+
+  .print-note { background:#fdf6ec; border:1px solid #f0dcb8; border-radius:10px; padding:1rem 1.2rem; margin:1.2rem 0; font-size:.92rem; }
+  .print-note b { color:var(--amber); }
+
+  .buy { background:linear-gradient(135deg,#0b2b24,#0d9488); color:#fff; border-radius:16px; padding:2rem 2.2rem; text-align:center; margin:2.5rem 0; }
+  .buy h2 { font-size:1.3rem; margin-bottom:.5rem; }
+  .buy p { opacity:.92; margin-bottom:1.2rem; font-size:.97rem; }
+  .buy .price { font-size:2rem; font-weight:800; margin-bottom:1rem; }
+  .buy a { display:inline-block; background:#fff; color:var(--dark); font-weight:700; text-decoration:none; padding:.9rem 2.2rem; border-radius:999px; }
+
+  .footer { text-align:center; font-size:.85rem; color:#6d8a82; margin-top:2rem; }
+  .footer a { color:var(--teal); }
+
+  @media print {
+    body { background:#fff; }
+    header.top, .buy, .footer, .print-note { display:none; }
+    .cover { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    .part, .box { break-inside:avoid; border-color:#ccc; }
+    .atelier { break-inside:avoid; }
+    .atelier th { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <div class="logo">Confiance<span> Gen&nbsp;Z</span> — Kit RH</div>
+  <div><a href="index.html">← Retour au site</a> · <a href="vente.html">Commander le kit</a></div>
+</header>
+
+<div class="cover">
+  <h1>Kit RH — Intégrer et faire grandir les jeunes pros</h1>
+  <p class="promesse">Promesse mesurable : à la fin du déploiement de ce kit, votre équipe sait animer un atelier d'intégration, conduire un entretien qui révèle le vrai niveau de confiance d'un jeune collaborateur, et mettre en place un plan d'action individuel avec des indicateurs — le tout sans recruter un psychologue.</p>
+  <div class="meta">
+    <span><b>Contenu</b> : 3 scripts d'atelier · 20 questions d'entretien · check-list d'intégration 30 jours · template de plan d'action</span>
+    <span><b>Cible</b> : équipes RH, managers, tuteurs de stage et d'alternance</span>
+    <span><b>Prix</b> : 79 € (licence d'usage interne à l'équipe RH)</span>
+  </div>
+</div>
+
+<div class="box">
+  <h2>Le constat qui justifie ce kit</h2>
+  <p>La confiance des jeunes professionnels au travail a <strong>chuté de 20 points en un an</strong> (source : Inc.com, 2026). Or la confiance n'est pas un état d'esprit : c'est un <strong>système</strong> que l'entreprise conçoit ou subit. Les trois leviers mesurables sur lesquels ce kit agit : <strong>la clarté du cadre</strong> (un jeune pro sait ce qu'on attend de lui), <strong>la fréquence du feedback</strong> (une fois par semaine minimum, pas une fois par an), et <strong>la sécurité psychologique</strong> (l'erreur se dit sans se punir). Chaque outil de ce kit actionne au moins un de ces leviers.</p>
+</div>
+
+<!-- ================= PARTIE 1 ================= -->
+<div class="part">
+  <div class="pnum">Partie 1</div>
+  <h2>3 scripts d'atelier, minute par minute</h2>
+  <p>Chaque atelier est conçu pour 60 à 90 minutes, animable par un manager sans formation spécifique. Matériel minimal : paperboard, post-its, impression des annexes. Les ateliers fonctionnent en présentiel comme en visio (avec un tableau virtuel partagé).</p>
+
+  <div class="atelier">
+    <h4>Atelier 1 — « Intégrer un jeune pro » (90 min)</h4>
+    <div class="objectif"><strong>Objectif</strong> : aligner l'équipe sur les 30 premiers jours d'un nouvel arrivant — rôles, rituels, pièges. Idéal la semaine précédant l'arrivée.</div>
+    <table>
+      <tr><th>Durée</th><th>Déroulé</th></tr>
+      <tr><td>10 min</td><td><strong>Ouverture</strong> — rappel du constat des 20 points (Inc.com) et de l'enjeu : l'intégration décide de la confiance pour 6 mois. Chaque participant écrit sur un post-it « la meilleure chose qu'on ait faite pour moi à mon arrivée ».</td></tr>
+      <tr><td>15 min</td><td><strong>Le parcours d'intégration idéal</strong> — présenter la check-list d'intégration 30 jours (partie 3). L'équipe identifie les 3 actions qui manquent souvent dans sa propre pratique.</td></tr>
+      <tr><td>20 min</td><td><strong>Atelier des rôles</strong> — définir qui fait quoi sur les 30 jours : le manager (cadre et feedback), le binôme référent (questions du quotidien), l'équipe (accueil et transmission), le RH (points d'étape). Remplir la matrice des responsabilités sur paperboard.</td></tr>
+      <tr><td>25 min</td><td><strong>Les pièges</strong> — brainstorm des 6 pièges d'intégration (ex. : donner trop d'info le jour 1, ne pas donner de feedback la première semaine, laisser le jeune pro sans tâche « réelle »). Pour chaque piège : une contre-mesure écrite.</td></tr>
+      <tr><td>15 min</td><td><strong>Le plan des 30 jours</strong> — rédiger la check-list concrète pour l'arrivée concernée : actions, responsables, dates. Chacun repart avec sa mission.</td></tr>
+      <tr><td>5 min</td><td><strong>Clôture</strong> — tour de table « ce que je fais différemment dès demain » + date du point d'étape J+15.</td></tr>
+    </table>
+    <div class="matos">📎 Matériel : post-its, paperboard, check-list partie 3 imprimée, matrice des rôles (annexe A du template de plan d'action).</div>
+  </div>
+
+  <div class="atelier">
+    <h4>Atelier 2 — « Donner un feedback qui fait grandir » (75 min)</h4>
+    <div class="objectif"><strong>Objectif</strong> : outiller les managers avec la méthode SBI (Situation-Comportement-Impact) et la pratique du feedback positif spécifique. Le feedback hebdomadaire est le levier n°1 de la confiance.</div>
+    <table>
+      <tr><th>Durée</th><th>Déroulé</th></tr>
+      <tr><td>10 min</td><td><strong>Ouverture</strong> — sondage : « combien de feedbacks précis avez-vous reçus la semaine dernière ? » Le constat : moins de 1 pour la plupart. Rappel : sans feedback, le cerveau comble par du négatif.</td></tr>
+      <tr><td>15 min</td><td><strong>La méthode SBI</strong> — présentation : Situation (quand/où), Comportement (fait observable), Impact (effet produit). Règle d'or : jamais de jugement de personne (« tu es lent ») — toujours un comportement (« le rapport est arrivé à J+3 »).</td></tr>
+      <tr><td>25 min</td><td><strong>Atelier de reformulation</strong> — distribuer 6 feedbacks « toxiques » (« tu n'es pas fiable », « fais un effort », « c'est moyen »). Chaque binôme les reformule en SBI. Correction collective : 3 critères — fait observable ? impact nommé ? alternative proposée ?</td></tr>
+      <tr><td>15 min</td><td><strong>Le feedback positif spécifique</strong> — exercice : pour chaque participant, écrire 2 feedbacks positifs SBI à donner cette semaine à des membres de l'équipe. Règle : le positif spécifique se pratique 3 fois plus souvent que le correctif.</td></tr>
+      <tr><td>10 min</td><td><strong>Le rituel hebdomadaire</strong> — définir le créneau récurrent (ex. : 15 min le vendredi) et le format : 1 positif SBI + 1 correctif SBI + 1 question ouverte. Chacun s'engage sur un créneau.</td></tr>
+    </table>
+    <div class="matos">📎 Matériel : fiches des 6 feedbacks toxiques, grille SBI imprimée (annexe B).</div>
+  </div>
+
+  <div class="atelier">
+    <h4>Atelier 3 — « La confiance en équipe » (60 min)</h4>
+    <div class="objectif"><strong>Objectif</strong> : diagnostiquer et renforcer la sécurité psychologique de l'équipe — le facteur n°1 des équipes performantes (projet Aristote, Google).</div>
+    <table>
+      <tr><th>Durée</th><th>Déroulé</th></tr>
+      <tr><td>10 min</td><td><strong>Ouverture</strong> — présenter le concept de sécurité psychologique : « peut-on dire son erreur, sa question, son désaccord sans risque pour son image ? » Sondage anonyme : 4 questions sur 5 (je peux dire que je ne comprends pas / je peux signaler une erreur / je peux proposer une idée différente / je peux demander de l'aide), notées 1-5.</td></tr>
+      <tr><td>15 min</td><td><strong>Lecture des scores</strong> — moyenne par question. Toute question sous 3,5/5 devient un chantier. Règle de discussion : on commente les scores, jamais les personnes.</td></tr>
+      <tr><td>20 min</td><td><strong>Le contrat d'équipe</strong> — l'équipe co-écrit 5 règles concrètes (ex. : « on se donne 2 minutes pour poser les questions sans jugement », « une erreur signalée dans les 24 h = zéro sanction, une procédure », « le désaccord s'exprime avec une alternative »). Chaque règle doit être comportementale, pas un principe.</td></tr>
+      <tr><td>10 min</td><td><strong>Le rituel de l'erreur</strong> — instaurer le « point erreur » hebdomadaire : 10 minutes où chacun peut partager une erreur et l'apprentissage associé. L'animateur commence par la sienne, la première fois.</td></tr>
+      <tr><td>5 min</td><td><strong>Clôture</strong> — date du re-sondage (J+30) pour mesurer la progression. Le contrat est affiché et signé.</td></tr>
+    </table>
+    <div class="matos">📎 Matériel : questionnaire anonyme imprimé (annexe C), paperboard pour le contrat.</div>
+  </div>
+</div>
+
+<!-- ================= PARTIE 2 ================= -->
+<div class="part">
+  <div class="pnum">Partie 2</div>
+  <h2>20 questions d'entretien commentées</h2>
+  <p>Utilisation : <strong>entretien d'intégration</strong> (J+15), <strong>entretien de feedback</strong> (mensuel), <strong>entretien de carrière</strong> (semestriel). Les questions sont conçues pour révéler le niveau réel de confiance — pas pour piéger. Pour chaque question : ce qu'elle révèle et les signaux à écouter.</p>
+
+  <div class="q"><div class="qq">A. Intégration (J+15) — 7 questions</div>
+    <div class="pourquoi"><b>1.</b> « Qu'est-ce qui t'a surpris en bien depuis ton arrivée ? Et en moins bien ? » — <b>Révèle</b> : l'écart attentes/réalité. Signal positif : des surprises nommées des deux côtés. Signal d'alerte : « rien » systématique (évitement).</div>
+    <div class="pourquoi"><b>2.</b> « Sur quoi hésites-tu encore à poser une question ? » — <b>Révèle</b> : les zones de gêne. Normalisez : « ici, une question est toujours bienvenue, même basique. »</div>
+    <div class="pourquoi"><b>3.</b> « Peux-tu me montrer une tâche que tu penses maîtriser, et une sur laquelle tu doutes ? » — <b>Révèle</b> : l'auto-évaluation honnête. Un jeune pro qui dit « je doute sur X » est sain ; celui qui dit « tout va très bien » après 15 jours mérite vérification.</div>
+    <div class="pourquoi"><b>4.</b> « Qui sont les personnes vers qui tu peux aller pour de l'aide ? » — <b>Révèle</b> : le réseau interne réel, pas le théorique. Si la liste est vide, le binôme référent n'a pas joué son rôle.</div>
+    <div class="pourquoi"><b>5.</b> « As-tu reçu assez de feedback depuis ton arrivée ? » — <b>Révèle</b> : la fréquence perçue. Le feedback doit être hebdomadaire, pas attendu.</div>
+    <div class="pourquoi"><b>6.</b> « Qu'est-ce qui serait le plus utile pour tes 15 prochains jours ? » — <b>Révèle</b> : la capacité à formuler des besoins. Encouragez toute demande précise (outil, méthode, personne).</div>
+    <div class="pourquoi"><b>7.</b> « Sur une échelle de 1 à 10, à quel point te sens-tu légitime dans ton poste aujourd'hui ? » — <b>Révèle</b> : le score de confiance de référence. Refaite la question à J+30 et J+90 : la progression est votre indicateur d'intégration.</div>
+  </div>
+
+  <div class="q"><div class="qq">B. Feedback (mensuel) — 7 questions</div>
+    <div class="pourquoi"><b>8.</b> « Qu'as-tu réussi ce mois dont tu es fier ? » — <b>Révèle</b> : la capacité à reconnaître ses succès (les personnes en doute répondent « rien de spécial »). Reformulez : « même petit, cite-le. »</div>
+    <div class="pourquoi"><b>9.</b> « Qu'est-ce qui n'a pas fonctionné comme prévu, et qu'en as-tu appris ? » — <b>Révèle</b> : le rapport à l'échec. Bonne réponse : un fait + un apprentissage. Mauvaise : un jugement sur soi (« je suis nul ») ou un tiers (« c'est la faute de… »).</div>
+    <div class="pourquoi"><b>10.</b> « Où as-tu eu besoin d'aide et ne l'as-tu pas demandée ? » — <b>Révèle</b> : le coût du non-dit. C'est la question la plus importante : chaque « je n'ai pas osé » est un point de confiance perdu.</div>
+    <div class="pourquoi"><b>11.</b> « Sur quoi veux-tu un feedback précis de ma part ? » — <b>Révèle</b> : la demande proactive. Un jeune pro qui demande un feedback ciblé est en progression.</div>
+    <div class="pourquoi"><b>12.</b> « Qu'est-ce qui te freine le plus en ce moment ? » — <b>Révèle</b> : les obstacles réels (outils, process, relations). Traitez-en un, même petit : c'est une preuve que la parole est utile.</div>
+    <div class="pourquoi"><b>13.</b> « As-tu pu dire non ou poser une limite ce mois-ci ? » — <b>Révèle</b> : la capacité à se protéger. Si jamais, travaillez un script DESC ensemble (voir formation, module 4).</div>
+    <div class="pourquoi"><b>14.</b> « Sur une échelle de 1 à 10, ta confiance au travail ce mois-ci ? » — <b>Révèle</b> : la tendance (à comparer au mois précédent). Une baisse de 2 points ou plus = entretien dédié sous 48 h.</div>
+  </div>
+
+  <div class="q"><div class="qq">C. Carrière (semestriel) — 6 questions</div>
+    <div class="pourquoi"><b>15.</b> « Quelle compétence veux-tu développer sur les 6 prochains mois, et pour quel usage concret ? » — <b>Révèle</b> : la projection. Exigez l'usage concret (« pour tenir les points clients »), pas le titre vague (« progresser »).</div>
+    <div class="pourquoi"><b>16.</b> « Quel type de mission te motive le plus : résoudre, construire, ou transmettre ? » — <b>Révèle</b> : le profil de contribution. Un « transmetteur » mérite des occasions de former ; un « constructeur » mérite des projets.</div>
+    <div class="pourquoi"><b>17.</b> « Qui admires-tu dans l'entreprise, et pourquoi ? » — <b>Révèle</b> : les modèles disponibles. Si la réponse est « personne », le jeune pro manque de repères — proposez des rencontres.</div>
+    <div class="pourquoi"><b>18.</b> « Qu'est-ce qui te ferait rester ici dans 2 ans ? » — <b>Révèle</b> : les leviers de fidélisation réels (mission, apprentissage, relations, rémunération). Notez la réponse : c'est votre plan de rétention personnalisé.</div>
+    <div class="pourquoi"><b>19.</b> « As-tu un exemple où tu as pris une initiative qui a dépassé ta mission ? » — <b>Révèle</b> : l'audace et la capacité à s'approprier un périmètre. Aucun exemple en 6 mois = manque d'occasions ou manque de permission — les deux se corrigent.</div>
+    <div class="pourquoi"><b>20.</b> « Sur une échelle de 1 à 10, à quel point te sens-tu en confiance pour demander une augmentation ou un changement de périmètre ? » — <b>Révèle</b> : la préparation à la négociation. Sous 6/10 : travaillez ensemble un script (données de marché + package) avant l'entretien salarial.</div>
+  </div>
+</div>
+
+<!-- ================= PARTIE 3 ================= -->
+<div class="part">
+  <div class="pnum">Partie 3</div>
+  <h2>Check-list d'intégration 30 jours</h2>
+  <p>12 actions cochables, avec responsable et délai. À imprimer et afficher. L'objectif : qu'aucun des 30 premiers jours ne dépende de l'improvisation.</p>
+
+  <div style="margin-top:1rem;">
+    <div class="check-item"><input type="checkbox"><div class="txt"><b>J-7 — Préparer le poste et l'accès</b><span>Matériel, comptes, badges, accès aux outils. Un jeune pro qui attend 3 jours ses accès démarre en position de doute.</span></div><span class="qui">IT + Manager</span></div>
+    <div class="check-item"><input type="checkbox"><div class="txt"><b>J-7 — Désigner le binôme référent</b><span>Un collègue (pas le manager) vers qui poser les questions « basiques » sans gêne. Rôle expliqué et accepté par écrit.</span></div><span class="qui">Manager</span></div>
+    <div class="check-item"><input type="checkbox"><div class="txt"><b>J1 — Accueil et tour des lieux</b><span>Présentations, visite, première réunion d'équipe. Le manager réserve 30 min exclusives (pas de réunion à côté).</span></div><span class="qui">Manager</span></div>
+    <div class="check-item"><input type="checkbox"><div class="txt"><b>J1 — Remise du cadre écrit</b><span>Fiche poste, missions des 30 jours, horaires, rituels d'équipe, personnes ressources. L'ambiguïté est l'ennemie n°1 de la confiance.</span></div><span class="qui">Manager</span></div>
+    <div class="check-item"><input type="checkbox"><div class="txt"><b>J2 — Première tâche « réelle » livrable</b><span>Petite mais utile à l'équipe, avec critère de réussite clair. Une preuve rapide vaut toutes les présentations.</span></div><span class="qui">Manager</span></div>
+    <div class="check-item"><input type="checkbox"><div class="txt"><b>J3 — Rituel hebdomadaire posé</b><span>Créneau fixe de 15 min : 1 positif + 1 correctif + 1 question ouverte. Il se tient quoi qu'il arrive, dès la première semaine.</span></div><span class="qui">Manager</span></div>
+    <div class="check-item"><input type="checkbox"><div class="txt"><b>J5 — Point binôme référent</b><span>30 min : règles du jeu, questions du quotidien, confidentialité. Le binôme sait qu'il est évalué sur l'accueil.</span></div><span class="qui">Binôme</span></div>
+    <div class="check-item"><input type="checkbox"><div class="txt"><b>J10 — Présentation à l'équipe</b><span>10 minutes : qui je suis, ce que je fais, ce dont j'ai besoin. Premier exercice de visibilité, cadré et bienveillant.</span></div><span class="qui">Jeune pro + Manager</span></div>
+    <div class="check-item"><input type="checkbox"><div class="txt"><b>J15 — Entretien d'intégration (7 questions)</b><span>Partie 2-A du kit. Noter le score de confiance de référence (question 7).</span></div><span class="qui">Manager + RH</span></div>
+    <div class="check-item"><input type="checkbox"><div class="txt"><b>J20 — Premier feedback écrit</b><span>Une page : 3 forces avec exemples SBI + 2 axes de progrès + plan d'action. Transmis et discuté.</span></div><span class="qui">Manager</span></div>
+    <div class="check-item"><input type="checkbox"><div class="txt"><b>J25 — Montée en responsabilité</b><span>Confier une mission avec un périmètre élargi et un livrable mesurable. Le jeune pro présente le résultat en réunion.</span></div><span class="qui">Manager</span></div>
+    <div class="check-item"><input type="checkbox"><div class="txt"><b>J30 — Bilan des 30 jours</b><span>Entretien : réussites, apprentissages, prochaines étapes, re-score de confiance (question 7). Plan d'action 60 jours engagé.</span></div><span class="qui">Manager + RH</span></div>
+  </div>
+  <div class="print-note"><b>💡 Bonne pratique</b> : le score de confiance (J15 → J30 → J90) est votre indicateur d'intégration. Une progression de +2 points en 90 jours est un excellent résultat ; une stagnation ou une baisse déclenche un plan d'action (partie 4).</div>
+</div>
+
+<!-- ================= PARTIE 4 ================= -->
+<div class="part">
+  <div class="pnum">Partie 4</div>
+  <h2>Template de plan d'action</h2>
+  <p>Deux niveaux : <strong>individuel</strong> (pour un jeune pro suivi) et <strong>collectif</strong> (pour l'équipe). À remplir lors du bilan J30, puis relu chaque mois.</p>
+
+  <h3>Plan d'action individuel</h3>
+  <table class="plan">
+    <tr><th>Objectif (30-90 jours)</th><th>Actions concrètes</th><th>Indicateur</th><th>Responsable</th><th>Échéance</th></tr>
+    <tr><td>Prendre la parole en réunion</td><td>1 intervention minimum par réunion ; préparer 1 question à l'avance</td><td>Nombre d'interventions/semaine (croissant)</td><td>Jeune pro</td><td>J30</td></tr>
+    <tr><td>Demander de l'aide sans gêne</td><td>1 demande cadrée par semaine (recherche + arbitrage)</td><td>Nombre de demandes formulées</td><td>Jeune pro</td><td>J30</td></tr>
+    <tr><td>Recevoir et utiliser le feedback</td><td>Participer au rituel hebdomadaire ; 1 demande de feedback précis par mois</td><td>Feedback demandé (oui/non) + actions issues</td><td>Jeune pro</td><td>J60</td></tr>
+    <tr><td>Poser ses limites</td><td>1 conversation DESC par quinzaine si surcharge</td><td>Conversation tenue (traçée au rituel)</td><td>Jeune pro</td><td>J60</td></tr>
+    <tr><td>Être visible par la contribution</td><td>1 amélioration documentée (chiffrée) livrée</td><td>Amélioration livrée + présentée</td><td>Jeune pro</td><td>J90</td></tr>
+    <tr><td>Construire son réseau interne</td><td>1 rencontre avec un aîné + 1 avec un pair par mois</td><td>Entretiens réalisés</td><td>Jeune pro</td><td>J90</td></tr>
+    <tr><td>Préparer la négociation (salaire/périmètre)</td><td>Dossier : données de marché + inventaire de preuves + script</td><td>Dossier complété</td><td>Jeune pro + Manager</td><td>J90</td></tr>
+  </table>
+
+  <h3>Plan d'action collectif (équipe)</h3>
+  <table class="plan">
+    <tr><th>Chantier</th><th>Actions</th><th>Indicateur</th><th>Responsable</th><th>Échéance</th></tr>
+    <tr><td>Fréquence du feedback</td><td>Rituel hebdomadaire installé chez tous les managers</td><td>% de collaborateurs avec feedback hebdo (sondage)</td><td>RH</td><td>J30</td></tr>
+    <tr><td>Sécurité psychologique</td><td>Atelier 3 animé ; contrat d'équipe affiché ; re-sondage à J+30</td><td>Score sécurité psychologique ≥ 3,5/5</td><td>Manager</td><td>J60</td></tr>
+    <tr><td>Intégration standardisée</td><td>Check-list 30 jours appliquée à chaque arrivée</td><td>% de check-lists complétées</td><td>RH</td><td>J30</td></tr>
+    <tr><td>Valorisation des jeunes pros</td><td>1 présentation de jeune pro par mois en réunion d'équipe</td><td>Présentations réalisées</td><td>Manager</td><td>J90</td></tr>
+  </table>
+
+  <div class="print-note"><b>💡 Bonne pratique</b> : chaque indicateur se lit sur 4 semaines, jamais sur une journée. Et chaque objectif doit avoir <strong>un responsable nommé</strong> : un objectif sans responsable est un vœu.</div>
+</div>
+
+<div class="buy">
+  <h2>Le Kit RH complet, prêt à déployer</h2>
+  <p>Cette page est le kit intégral : scripts d'atelier, questions, check-list et templates. La version achetée ajoute les 3 annexes imprimables (matrice des rôles, grille SBI, questionnaire anonyme), les versions modifiables (Word/Excel) et les mises à jour à vie.</p>
+  <div class="price">79 € — licence équipe RH</div>
+  <a href="vente.html#offre-kit">Commander le kit →</a>
+</div>
+
+<div class="footer">
+  © 2026 Confiance Gen Z — par El mouskito Studio · <a href="index.html">Retour au site</a> · <a href="formation.html">Découvrir la formation</a>
+</div>
+
+</div>
+</body>
+</html>

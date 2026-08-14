@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Commander — Confiance Gen Z | Formation + Kit RH</title>
+<meta name="description" content="Commande de la formation Confiance au travail Gen Z (27 €), du Kit RH (79 €) ou du Pack Entreprise (197 €). Livraison 24-48 h. Garantie 14 jours.">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Segoe UI', system-ui, sans-serif; background:#04120f; color:#e8f4f0; line-height:1.6; }
+  .wrap { max-width:1060px; margin:0 auto; padding:2rem 1.4rem 4rem; }
+
+  header { display:flex; justify-content:space-between; align-items:center; padding:1rem 0 2rem; }
+  .logo { font-weight:800; font-size:1.15rem; } .logo span { color:#2dd4bf; }
+  header a { color:#9fd4c8; text-decoration:none; font-size:.9rem; margin-left:1.2rem; } header a:hover { color:#5eead4; }
+
+  h1 { font-size:clamp(1.7rem, 4.5vw, 2.5rem); margin-bottom:.4rem; background:linear-gradient(120deg,#ccfbf1,#2dd4bf); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .intro { color:#9fd4c8; margin-bottom:2rem; max-width:780px; }
+
+  .pricing { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1.4rem; margin-bottom:2.5rem; align-items:stretch; }
+  .plan { background:rgba(9,32,27,.8); border:1px solid rgba(255,255,255,.1); border-radius:20px; padding:1.8rem; display:flex; flex-direction:column; position:relative; }
+  .plan.featured { border-color:rgba(45,212,191,.6); box-shadow:0 0 50px rgba(13,148,136,.22); }
+  .plan .tag { position:absolute; top:-12px; left:50%; transform:translateX(-50%); background:linear-gradient(120deg,#0d9488,#22d3ee); color:#fff; font-size:.72rem; font-weight:700; padding:.3rem 1rem; border-radius:999px; letter-spacing:.06em; text-transform:uppercase; white-space:nowrap; }
+  .plan h2 { font-size:1.15rem; }
+  .plan .price { font-size:2.2rem; font-weight:800; margin:.6rem 0 .2rem; color:#ccfbf1; }
+  .plan .price small { font-size:.85rem; color:#5d8b80; font-weight:400; }
+  .plan ul { list-style:none; margin:1.1rem 0 1.5rem; flex:1; }
+  .plan li { padding:.38rem 0; color:#a8d8cd; font-size:.92rem; padding-left:1.6rem; position:relative; }
+  .plan li::before { content:"✓"; position:absolute; left:0; color:#2dd4bf; font-weight:700; }
+  .plan .btn { text-align:center; }
+
+  .btn { padding:.85rem 1.8rem; border-radius:999px; font-weight:600; border:none; cursor:pointer; font-size:1rem; text-decoration:none; display:inline-block; transition:transform .15s, box-shadow .15s; }
+  .btn-primary { background:linear-gradient(120deg,#0d9488,#22d3ee); color:#fff; box-shadow:0 0 24px rgba(13,148,136,.35); }
+  .btn-primary:hover { transform:translateY(-2px); box-shadow:0 0 36px rgba(13,148,136,.6); }
+  .btn-ghost { background:rgba(255,255,255,.06); color:#cdeee6; border:1px solid rgba(255,255,255,.2); }
+  .btn-ghost:hover { background:rgba(255,255,255,.12); }
+
+  .order { background:rgba(9,32,27,.8); border:1px solid rgba(45,212,191,.45); border-radius:20px; padding:1.8rem; margin-top:1rem; }
+  .order h2 { color:#ccfbf1; font-size:1.2rem; margin-bottom:.5rem; }
+  .order .sub { color:#9fd4c8; font-size:.92rem; margin-bottom:1.2rem; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+  @media (max-width:700px){ .grid2{grid-template-columns:1fr;} }
+  .f label { display:block; font-size:.85rem; color:#5eead4; margin-bottom:.35rem; font-weight:600; }
+  .f input, .f select, .f textarea { width:100%; padding:.7rem .9rem; border-radius:10px; border:1px solid rgba(255,255,255,.15); background:#0d241f; color:#e8f4f0; font-size:.95rem; outline:none; font-family:inherit; }
+  .f textarea { resize:vertical; min-height:80px; }
+  .note { font-size:.8rem; color:#5d8b80; margin-top:.8rem; }
+  .success { background:rgba(52,211,153,.12); border:1px solid rgba(52,211,153,.4); color:#6ee7b7; border-radius:12px; padding:1rem 1.2rem; margin-top:1rem; display:none; }
+  .success.visible { display:block; }
+
+  .guarantee { display:flex; gap:1rem; align-items:center; background:rgba(9,32,27,.6); border:1px solid rgba(255,255,255,.08); border-radius:16px; padding:1.3rem 1.5rem; margin-top:2rem; }
+  .guarantee .ico { font-size:2rem; }
+  .guarantee h3 { color:#ccfbf1; font-size:1rem; }
+  .guarantee p { color:#9fd4c8; font-size:.88rem; }
+
+  .footer { border-top:1px solid rgba(255,255,255,.08); margin-top:3rem; padding-top:1.5rem; display:flex; justify-content:space-between; flex-wrap:wrap; gap:.8rem; color:#4c7a70; font-size:.85rem; }
+  .footer a { color:#2dd4bf; text-decoration:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">Confiance<span> Gen&nbsp;Z</span></div>
+    <div><a href="index.html">Accueil</a> <a href="formation.html">Aperçu formation</a> <a href="kit-rh.html">Aperçu kit RH</a></div>
+  </header>
+
+  <h1>Reprenez confiance. Ou faites grandir ceux qui doutent.</h1>
+  <p class="intro">La confiance des jeunes pros a chuté de 20 points en un an (Inc.com, 2026). Choisissez votre levier : la formation pour les 20-30 ans, le kit pour les équipes RH et managers, ou le pack complet pour l'entreprise. Livraison sous 24-48 h, garantie 14 jours.</p>
+
+  <div class="pricing">
+    <div class="plan">
+      <h2>Formation PDF</h2>
+      <div class="price">27 €<small> / accès à vie</small></div>
+      <ul>
+        <li>7 modules niveau expert (~5 h + exercices)</li>
+        <li>Exemples réels + 12 scripts supplémentaires</li>
+        <li>Checklist finale + plan d'action 90 jours</li>
+        <li>Corrigés détaillés + tableaux de suivi</li>
+        <li>Mises à jour à vie · Garantie 14 jours</li>
+      </ul>
+      <a class="btn btn-ghost" href="#commander">Commander →</a>
+    </div>
+    <div class="plan featured">
+      <div class="tag">Pour les entreprises</div>
+      <h2>Kit RH complet</h2>
+      <div class="price">79 €<small> / licence équipe RH</small></div>
+      <ul>
+        <li>3 scripts d'atelier minute par minute</li>
+        <li>20 questions d'entretien commentées</li>
+        <li>Check-list d'intégration 30 jours</li>
+        <li>Template de plan d'action + 3 annexes imprimables</li>
+        <li>Versions modifiables (Word/Excel)</li>
+        <li>Garantie 14 jours</li>
+      </ul>
+      <a class="btn btn-primary" href="#commander">Commander →</a>
+    </div>
+    <div class="plan">
+      <h2>Pack Entreprise</h2>
+      <div class="price">197 €<small> / entreprise</small></div>
+      <ul>
+        <li>Kit RH (licence entreprise élargie)</li>
+        <li>Licence de diffusion de la formation aux salariés</li>
+        <li>1 session d'adaptation du kit à votre contexte</li>
+        <li>Priorité de réponse (24 h)</li>
+        <li>Garantie 14 jours</li>
+      </ul>
+      <a class="btn btn-ghost" href="#commander">Commander →</a>
+    </div>
+  </div>
+
+  <div class="order" id="commander">
+    <h2>🛒 Passer commande</h2>
+    <p class="sub">Après réception de votre commande, nous vous confirmons les modalités de paiement (virement ou message direct) et livrons sous 24-48 h ouvrées. Stripe (carte) arrive bientôt.</p>
+    <div class="grid2">
+      <div class="f"><label>Votre nom *</label><input type="text" id="o-nom" placeholder="Prénom Nom"></div>
+      <div class="f"><label>Votre email *</label><input type="email" id="o-email" placeholder="vous@exemple.fr"></div>
+      <div class="f"><label>Produit choisi</label>
+        <select id="o-option">
+          <option value="Formation PDF Confiance Gen Z (27 €)">Formation PDF Confiance Gen Z (27 €)</option>
+          <option value="Kit RH complet (79 €)">Kit RH complet (79 €)</option>
+          <option value="Pack Entreprise — kit + licence (197 €)">Pack Entreprise — kit + licence (197 €)</option>
+        </select>
+      </div>
+      <div class="f"><label>Type d'acheteur</label>
+        <select id="o-type">
+          <option value="Particulier">Particulier (jeune pro)</option>
+          <option value="Entreprise / RH">Entreprise / équipe RH</option>
+          <option value="Manager / tuteur">Manager / tuteur</option>
+        </select>
+      </div>
+      <div class="f" style="grid-column:1/-1;"><label>Entreprise (si applicable) + précisions (optionnel)</label><textarea id="o-msg" placeholder="Nom de l'entreprise, nombre de collaborateurs concernés, contexte, question…"></textarea></div>
+    </div>
+    <div style="margin-top:1.2rem;"><button class="btn btn-primary" id="o-submit">Envoyer ma commande ✉️</button></div>
+    <p class="note">🔒 Vos coordonnées ne servent qu'au traitement de votre commande. Garantie 14 jours satisfait ou remboursé sur les trois offres.</p>
+    <div class="success" id="o-success"><strong>✅ Commande envoyée !</strong> Vous recevez une confirmation par email dans quelques minutes, puis notre réponse sous 24 h avec les modalités de paiement et de livraison.</div>
+  </div>
+
+  <div class="guarantee">
+    <div class="ico">🛡️</div>
+    <div>
+      <h3>Garantie 14 jours satisfait ou remboursé</h3>
+      <p>Si le produit ne correspond pas à vos besoins, vous êtes remboursé intégralement, sans condition ni justification. C'est le niveau d'exigence que nous appliquons à nos propres contenus.</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div>© 2026 Confiance Gen Z — par El mouskito Studio</div>
+    <div><a href="index.html">Accueil</a> · <a href="formation.html">Formation</a> · <a href="kit-rh.html">Kit RH</a></div>
+  </div>
+</div>
+
+<script src="chatbot-config.js"></script>
+<script>
+(function () {
+  if (location.hash === '#offre-formation') document.getElementById('o-option').value = 'Formation PDF Confiance Gen Z (27 €)';
+  if (location.hash === '#offre-kit') document.getElementById('o-option').value = 'Kit RH complet (79 €)';
+  if (location.hash === '#offre-entreprise') document.getElementById('o-option').value = 'Pack Entreprise — kit + licence (197 €)';
+
+  document.getElementById('o-submit').addEventListener('click', function () {
+    var nom = document.getElementById('o-nom').value.trim();
+    var email = document.getElementById('o-email').value.trim();
+    var opt = document.getElementById('o-option').value;
+    var type = document.getElementById('o-type').value;
+    var msg = document.getElementById('o-msg').value.trim();
+
+    if (!nom || !email || email.indexOf('@') === -1) { alert('Merci de renseigner votre nom et un email valide.'); return; }
+
+    var ej = window.CHATBOT_CONFIG && window.CHATBOT_CONFIG.emailjs;
+    if (!ej) { alert('Configuration email indisponible.'); return; }
+    var question = 'COMMANDE CONFIANCE GEN Z — produit: ' + opt + ' | acheteur: ' + type +
+      (msg ? ' | précisions: ' + msg : '');
+    var n = 0;
+    var attempt = function () {
+      if (window.emailjs) {
+        emailjs.send(ej.serviceId, ej.templateId, {
+          name: nom, email: email, question: question, site: 'Confiance Gen Z'
+        }).then(function () {
+          document.getElementById('o-success').classList.add('visible');
+          document.getElementById('o-submit').disabled = true;
+        }).catch(function () {
+          alert('Échec de l\u2019envoi. Merci de réessayer ou d\u2019écrire directement à notre équipe.');
+        });
+      } else if (n < 15) { n++; setTimeout(attempt, 300); }
+      else { alert('Service d\u2019envoi indisponible pour le moment. Merci de réessayer.'); }
+    };
+    attempt();
+  });
+})();
+</script>
+<script src="chatbot.js"></script>
+<script src="assets/js/voice-config.js"></script>
+<script src="assets/js/voice-widget.js"></script>
+</body>
+</html>
