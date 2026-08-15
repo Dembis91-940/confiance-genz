@@ -5,6 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Commander — Confiance Gen Z | Formation + Kit RH</title>
 <meta name="description" content="Commande de la formation Confiance au travail Gen Z (27 €), du Kit RH (79 €) ou du Pack Entreprise (197 €). Livraison 24-48 h. Garantie 14 jours.">
+<meta property="og:title" content="Commander — Confiance Gen Z | Formation + Kit RH">
+<meta property="og:description" content="Commande de la formation Confiance au travail Gen Z (27 €), du Kit RH (79 €) ou du Pack Entreprise (197 €). Livraison 24-48 h. Garantie 14 jours.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Confiance au travail Gen Z — Formation, Kit RH et Pack Entreprise",
+  "description": "Formation PDF (27 €), Kit RH complet (79 €) et Pack Entreprise avec licence (197 €) pour restaurer la confiance des jeunes pros. Livraison sous 24-48 h, garantie 14 jours.",
+  "offers": {
+    "@type": "AggregateOffer",
+    "priceCurrency": "EUR",
+    "lowPrice": "27",
+    "highPrice": "197",
+    "offerCount": "3",
+    "availability": "https://schema.org/InStock"
+  }
+}
+</script>
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
   body { font-family:'Segoe UI', system-ui, sans-serif; background:#04120f; color:#e8f4f0; line-height:1.6; }
@@ -55,6 +76,17 @@
   .footer { border-top:1px solid rgba(255,255,255,.08); margin-top:3rem; padding-top:1.5rem; display:flex; justify-content:space-between; flex-wrap:wrap; gap:.8rem; color:#4c7a70; font-size:.85rem; }
   .footer a { color:#2dd4bf; text-decoration:none; }
 </style>
+  /* Animations au scroll (progressif, non intrusif, respecte prefers-reduced-motion) */
+  .js .reveal { opacity:0; transform:translateY(26px); transition:opacity .7s ease, transform .7s ease; will-change:opacity, transform; }
+  .js .reveal.visible { opacity:1; transform:none; }
+  .js .reveal.d1 { transition-delay:.12s; }
+  .js .reveal.d2 { transition-delay:.24s; }
+  .js .reveal.d3 { transition-delay:.36s; }
+  @media (prefers-reduced-motion: reduce) {
+    .js .reveal { opacity:1 !important; transform:none !important; transition:none !important; }
+  }
+
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 <div class="wrap">
@@ -66,7 +98,7 @@
   <h1>Reprenez confiance. Ou faites grandir ceux qui doutent.</h1>
   <p class="intro">La confiance des jeunes pros a chuté de 20 points en un an (Inc.com, 2026). Choisissez votre levier : la formation pour les 20-30 ans, le kit pour les équipes RH et managers, ou le pack complet pour l'entreprise. Livraison sous 24-48 h, garantie 14 jours.</p>
 
-  <div class="pricing">
+  <div class="pricing reveal">
     <div class="plan">
       <h2>Formation PDF</h2>
       <div class="price">27 €<small> / accès à vie</small></div>
@@ -107,7 +139,7 @@
     </div>
   </div>
 
-  <div class="order" id="commander">
+  <div class="order reveal d1" id="commander">
     <h2>🛒 Passer commande</h2>
     <p class="sub">Après réception de votre commande, nous vous confirmons les modalités de paiement (virement ou message direct) et livrons sous 24-48 h ouvrées. Stripe (carte) arrive bientôt.</p>
     <div class="grid2">
@@ -134,7 +166,7 @@
     <div class="success" id="o-success"><strong>✅ Commande envoyée !</strong> Vous recevez une confirmation par email dans quelques minutes, puis notre réponse sous 24 h avec les modalités de paiement et de livraison.</div>
   </div>
 
-  <div class="guarantee">
+  <div class="guarantee reveal d2">
     <div class="ico">🛡️</div>
     <div>
       <h3>Garantie 14 jours satisfait ou remboursé</h3>
@@ -189,5 +221,22 @@
 <script src="chatbot.js"></script>
 <script src="assets/js/voice-config.js"></script>
 <script src="assets/js/voice-widget.js"></script>
+<script>
+/* Animations au scroll — IntersectionObserver (non intrusif, respecte prefers-reduced-motion) */
+(function () {
+  var els = document.querySelectorAll('.reveal');
+  if (!els.length) return;
+  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    for (var i = 0; i < els.length; i++) els[i].classList.add('visible');
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+  for (var j = 0; j < els.length; j++) io.observe(els[j]);
+})();
+</script>
 </body>
 </html>

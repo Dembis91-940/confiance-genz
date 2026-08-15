@@ -11,6 +11,22 @@
 <meta property="og:locale" content="fr_FR">
 <meta name="twitter:card" content="summary">
 <meta name="description" content="La confiance des jeunes pros a chuté de 20 points en un an. Formation PDF niveau expert (27 €), Kit RH complet (79 €), Pack entreprise avec licence (197 €). Garantie 14 jours.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Confiance au travail Gen Z — Formation + Kit RH",
+  "description": "Formation PDF niveau expert (27 €), Kit RH complet (79 €) et Pack entreprise avec licence (197 €) pour restaurer la confiance des jeunes pros au travail. Garantie 14 jours.",
+  "offers": {
+    "@type": "AggregateOffer",
+    "priceCurrency": "EUR",
+    "lowPrice": "27",
+    "highPrice": "197",
+    "offerCount": "3",
+    "availability": "https://schema.org/InStock"
+  }
+}
+</script>
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
   body { font-family:'Segoe UI', system-ui, sans-serif; background:#070b14; color:#e8ecf5; overflow-x:hidden; }
@@ -106,6 +122,17 @@
   .footer a { color:#67e8f9; text-decoration:none; }
   .footer a:hover { text-decoration:underline; }
 </style>
+  /* Animations au scroll (progressif, non intrusif, respecte prefers-reduced-motion) */
+  .js .reveal { opacity:0; transform:translateY(26px); transition:opacity .7s ease, transform .7s ease; will-change:opacity, transform; }
+  .js .reveal.visible { opacity:1; transform:none; }
+  .js .reveal.d1 { transition-delay:.12s; }
+  .js .reveal.d2 { transition-delay:.24s; }
+  .js .reveal.d3 { transition-delay:.36s; }
+  @media (prefers-reduced-motion: reduce) {
+    .js .reveal { opacity:1 !important; transform:none !important; transition:none !important; }
+  }
+
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 <nav class="nav">
@@ -125,15 +152,15 @@
   <div class="hero-inner">
     <div class="layer" data-depth="0.45">
       <div style="text-align:center">
-        <div class="badge">Formation + Kit RH — niveau expert</div>
-        <div class="title" id="titre">La confiance des jeunes pros<br>a chuté de <em>20 points</em> en un an —<br>offrez-leur le retour.</div>
+        <div class="badge reveal">Formation + Kit RH — niveau expert</div>
+        <div class="title reveal d1" id="titre">La confiance des jeunes pros<br>a chuté de <em>20 points</em> en un an —<br>offrez-leur le retour.</div>
       </div>
     </div>
     <div class="layer" data-depth="0.55">
-      <div class="subtitle">En 2 semaines, vos jeunes collaborateurs gagnent en confiance,<br>osent décider et travaillent en autonomie.</div>
+      <div class="subtitle reveal d2">En 2 semaines, vos jeunes collaborateurs gagnent en confiance,<br>osent décider et travaillent en autonomie.</div>
     </div>
     <div class="layer" data-depth="0.7">
-      <div class="cta">
+      <div class="cta reveal d3">
         <a class="btn btn-primary" href="#formation">Découvrir la formation →</a>
         <a class="btn btn-ghost" href="#commander">Commander le kit RH</a>
       </div>
@@ -143,12 +170,12 @@
 </section>
 
 <section class="block" id="formation">
-  <div class="sec-head">
+  <div class="sec-head reveal">
     <div class="kicker">La formation</div>
     <h2>7 modules niveau expert pour restaurer la confiance</h2>
     <p>Chaque module : leçon dense, exemple réel tiré du terrain et exercice pratique. À lire seul ou à déployer avec votre équipe — le format est pensé pour être appliqué dès le lendemain.</p>
   </div>
-  <div class="grid">
+  <div class="grid reveal d1">
     <div class="mod"><div class="num">01</div><h3>Le syndrome de l'imposteur Gen Z</h3><p>Comprendre le mécanisme, les 4 déclencheurs chez les 20-30 ans et le protocole de recadrage en 3 étapes.</p></div>
     <div class="mod"><div class="num">02</div><h3>Le feedback qui rassure</h3><p>La méthode SBI (Situation, Comportement, Impact) : formuler sans blesser, recevoir sans s'effondrer.</p></div>
     <div class="mod"><div class="num">03</div><h3>L'autonomie pas-à-pas</h3><p>La matrice de délégation progressive : mission claire, critères de réussite, points de contrôle sans micro-management.</p></div>
@@ -160,12 +187,12 @@
 </section>
 
 <section class="block" id="offres">
-  <div class="sec-head">
+  <div class="sec-head reveal">
     <div class="kicker">Les offres</div>
     <h2>Choisissez votre formule</h2>
     <p>Livraison immédiate par email après commande. Garantie « satisfait ou remboursé » 14 jours, sans condition.</p>
   </div>
-  <div class="offers">
+  <div class="offers reveal d1">
     <div class="offer">
       <h3>📘 Formation PDF</h3>
       <div class="tagline">Pour le jeune pro qui veut reprendre confiance, seul et à son rythme.</div>
@@ -212,7 +239,7 @@
 </section>
 
 <section class="block" id="commander">
-  <div class="order-card" id="carte">
+  <div class="order-card reveal" id="carte">
     <h2>📦 Commander</h2>
     <p class="note">Après votre commande, vous recevez une confirmation par email avec le lien de paiement sécurisé. Vos fichiers vous sont livrés dès réception du paiement.</p>
     <label for="f-nom">Votre nom</label>
@@ -395,5 +422,22 @@ function commander(){
 <script src="chatbot.js"></script>
 <script src="assets/js/voice-config.js"></script>
 <script src="assets/js/voice-widget.js"></script>
+<script>
+/* Animations au scroll — IntersectionObserver (non intrusif, respecte prefers-reduced-motion) */
+(function () {
+  var els = document.querySelectorAll('.reveal');
+  if (!els.length) return;
+  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    for (var i = 0; i < els.length; i++) els[i].classList.add('visible');
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+  for (var j = 0; j < els.length; j++) io.observe(els[j]);
+})();
+</script>
 </body>
 </html>
