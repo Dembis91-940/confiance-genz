@@ -24,10 +24,11 @@
   }
 }
 </script>
-<style>
-  :root { --teal:#0b6e63; --dark:#0b1f1b; --ink:#1c2b27; }
+<style>@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Unbounded:wght@600;700;800&display=swap');
+
+  :root { --teal:#c2255c; --dark:#120812; --ink:#1c0f1a; }
   * { margin:0; padding:0; box-sizing:border-box; }
-  body { font-family:Georgia, 'Times New Roman', serif; background:#eef3f1; color:var(--ink); line-height:1.75; }
+  body { font-family:Georgia, 'Times New Roman', serif; background:#f9edf4; color:var(--ink); line-height:1.75; }
   .wrap { max-width:860px; margin:0 auto; padding:2.5rem 2rem 5rem; }
 
   header.top { display:flex; justify-content:space-between; align-items:center; margin-bottom:2rem; gap:.8rem 1.4rem; flex-wrap:wrap; }
@@ -36,47 +37,47 @@
   header.top a { font-family:'Segoe UI',sans-serif; color:var(--teal); text-decoration:none; font-size:.88rem; white-space:nowrap; }
   @media (max-width:560px){ header.top > div:last-child { display:flex; flex-wrap:wrap; gap:.4rem .9rem; } }
 
-  .cover { background:linear-gradient(135deg,#0b2b24,#0d9488); color:#fff; border-radius:18px; padding:2.8rem 2.6rem; margin-bottom:2.5rem; }
+  .cover { background:linear-gradient(135deg,#160a15,#ff3d81); color:#fff; border-radius:18px; padding:2.8rem 2.6rem; margin-bottom:2.5rem; }
   .cover h1 { font-size:clamp(1.7rem,4vw,2.5rem); line-height:1.25; margin-bottom:1rem; font-family:'Segoe UI',sans-serif; font-weight:800; }
   .cover .promesse { font-size:1.06rem; line-height:1.7; opacity:.95; font-style:italic; margin-bottom:1.3rem; }
   .cover .meta { display:flex; flex-wrap:wrap; gap:.5rem 1.4rem; font-family:'Segoe UI',sans-serif; font-size:.85rem; opacity:.9; }
   .cover .meta b { font-weight:700; }
 
-  .box { background:#fff; border:1px solid #dce7e3; border-radius:14px; padding:1.5rem 1.7rem; margin:1.4rem 0; }
+  .box { background:#fff; border:1px solid #f7e8f2; border-radius:14px; padding:1.5rem 1.7rem; margin:1.4rem 0; }
   .box h2 { font-family:'Segoe UI',sans-serif; font-size:1.05rem; color:var(--dark); margin-bottom:.5rem; }
   .box p { font-size:.98rem; }
   .box ul { padding-left:1.4rem; }
   .box li { margin:.35rem 0; font-size:.97rem; }
 
-  .module { background:#fff; border:1px solid #dce7e3; border-left:5px solid var(--teal); border-radius:14px; padding:2rem 2.2rem; margin:2.2rem 0; }
+  .module { background:#fff; border:1px solid #f7e8f2; border-left:5px solid var(--teal); border-radius:14px; padding:2rem 2.2rem; margin:2.2rem 0; }
   .module .mnum { font-family:'Segoe UI',sans-serif; font-size:.8rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--teal); }
   .module h2 { font-family:'Segoe UI',sans-serif; font-size:1.45rem; color:var(--dark); margin:.2rem 0 1rem; }
   .module h3 { font-family:'Segoe UI',sans-serif; font-size:1.05rem; color:var(--dark); margin:1.4rem 0 .5rem; }
   .module p { margin-bottom:.9rem; font-size:.99rem; }
   .module ul, .module ol { padding-left:1.5rem; margin-bottom:.9rem; }
   .module li { margin:.4rem 0; font-size:.97rem; }
-  .exemple { background:#f0faf7; border:1px solid #bfe8df; border-radius:10px; padding:1rem 1.2rem; margin:1rem 0; font-size:.95rem; }
+  .exemple { background:#f0faf7; border:1px solid #f0c8df; border-radius:10px; padding:1rem 1.2rem; margin:1rem 0; font-size:.95rem; }
   .exemple b { color:var(--teal); font-family:'Segoe UI',sans-serif; font-size:.8rem; letter-spacing:.06em; text-transform:uppercase; }
-  .exercice { background:#fdf6ec; border:1px solid #f0dcb8; border-radius:10px; padding:1rem 1.2rem; margin:1rem 0; font-size:.95rem; }
-  .exercice b { color:#b45309; font-family:'Segoe UI',sans-serif; font-size:.8rem; letter-spacing:.06em; text-transform:uppercase; }
+  .exercice { background:#fff4ec; border:1px solid #ffd9a8; border-radius:10px; padding:1rem 1.2rem; margin:1rem 0; font-size:.95rem; }
+  .exercice b { color:#e8a33d; font-family:'Segoe UI',sans-serif; font-size:.8rem; letter-spacing:.06em; text-transform:uppercase; }
   .script { background:#f4f4f4; border-radius:10px; padding:1rem 1.2rem; margin:1rem 0; font-size:.94rem; font-family:'Segoe UI',sans-serif; }
   .script .qui { color:var(--teal); font-weight:700; }
   .points { background:#f7faf9; border:1px dashed #9ec5ba; border-radius:10px; padding:1rem 1.3rem; margin:1.2rem 0 0; }
   .points b { font-family:'Segoe UI',sans-serif; font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; color:var(--teal); }
   .points li { font-size:.94rem; }
 
-  .checklist { background:#fff; border:1px solid #dce7e3; border-radius:14px; padding:2rem 2.2rem; margin:2.2rem 0; }
+  .checklist { background:#fff; border:1px solid #f7e8f2; border-radius:14px; padding:2rem 2.2rem; margin:2.2rem 0; }
   .checklist h2 { font-family:'Segoe UI',sans-serif; color:var(--dark); margin-bottom:1rem; }
-  .checklist li { list-style:none; padding:.55rem 0; border-bottom:1px solid #eef3f1; font-size:.97rem; }
+  .checklist li { list-style:none; padding:.55rem 0; border-bottom:1px solid #f9edf4; font-size:.97rem; }
   .checklist input { margin-right:.7rem; accent-color:var(--teal); transform:scale(1.15); }
 
-  .buy { background:linear-gradient(135deg,#0b2b24,#0d9488); color:#fff; border-radius:16px; padding:2rem 2.2rem; text-align:center; margin:2.5rem 0; }
+  .buy { background:linear-gradient(135deg,#160a15,#ff3d81); color:#fff; border-radius:16px; padding:2rem 2.2rem; text-align:center; margin:2.5rem 0; }
   .buy h2 { font-family:'Segoe UI',sans-serif; font-size:1.3rem; margin-bottom:.5rem; }
   .buy p { opacity:.92; margin-bottom:1.2rem; font-size:.97rem; }
   .buy .price { font-size:2rem; font-weight:800; font-family:'Segoe UI',sans-serif; margin-bottom:1rem; }
   .buy a { display:inline-block; background:#fff; color:var(--dark); font-family:'Segoe UI',sans-serif; font-weight:700; text-decoration:none; padding:.9rem 2.2rem; border-radius:999px; }
 
-  .footer { text-align:center; font-family:'Segoe UI',sans-serif; font-size:.85rem; color:#6d8a82; margin-top:2rem; }
+  .footer { text-align:center; font-family:'Segoe UI',sans-serif; font-size:.85rem; color:#8a6d82; margin-top:2rem; }
   .footer a { color:var(--teal); }
 
   @media print {
@@ -86,6 +87,70 @@
     .module, .box, .checklist { break-inside:avoid; border-color:#ccc; }
     .exemple, .exercice { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
   }
+
+/* ============ V3 FUTURISTE ============ */
+body{font-family:'Sora','Segoe UI',system-ui,sans-serif}
+h1,h2,h3,h4,.title,.subtitle,.kicker,.num,.big,.price,.score{font-family:'Unbounded','Sora',system-ui,sans-serif;letter-spacing:-.02em}
+body{
+  background:
+    radial-gradient(1000px 560px at 85% -10%,rgba(255,61,129,.15),transparent 60%),
+    radial-gradient(820px 500px at -10% 25%,rgba(168,85,247,.12),transparent 60%),
+    radial-gradient(700px 460px at 50% 115%,rgba(200,245,66,.05),transparent 60%),
+    #0f0711;
+  background-attachment:fixed;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+  background-size:46px 46px;
+  -webkit-mask-image:radial-gradient(ellipse 120% 90% at 50% 0%,#000 30%,transparent 78%);
+  mask-image:radial-gradient(ellipse 120% 90% at 50% 0%,#000 30%,transparent 78%);
+}
+.content,.wrap{position:relative;z-index:1}
+.card,.block,.box,.offer,.order-card,.plan,.module,.exemple,.exercice,.checklist,.matos,.atelier,.pourquoi,.pop,.note,.flag,.reassure{
+  background:rgba(255,255,255,.04) !important;
+  backdrop-filter:blur(14px) saturate(150%);
+  -webkit-backdrop-filter:blur(14px) saturate(150%);
+  border:1px solid rgba(255,255,255,.12) !important;
+  box-shadow:0 12px 40px -16px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card,.block,.box,.offer,.order-card,.plan,.module,.exemple,.exercice,.checklist,.matos,.atelier,.pourquoi,.pop,.note,.flag,.reassure:hover{
+  transform:translateY(-4px);
+  border-color:rgba(255,61,129,.13) !important;
+  box-shadow:0 20px 50px -16px rgba(255,61,129,.32),0 0 0 1px rgba(255,61,129,.13);
+}
+.btn-primary,.btn-buy{
+  background:linear-gradient(120deg,#ff3d81,#a855f7) !important;
+  background-size:180% 180% !important;
+  color:#fff !important;
+  box-shadow:0 10px 30px -8px rgba(255,61,129,.32),inset 0 1px 0 rgba(255,255,255,.2);
+  animation:btnFlow 5s ease infinite;
+  border:0 !important;
+}
+@keyframes btnFlow{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.btn-primary,.btn-buy,.btn-commander,.btn-submit{color:#1c0512 !important;text-shadow:none !important}
+.btn-primary,.btn-buy:hover{transform:translateY(-2px);box-shadow:0 16px 44px -8px rgba(255,61,129,.32)}
+.btn-ghost{background:rgba(255,255,255,.03) !important;border:1px solid rgba(255,255,255,.12) !important;color:#f4e8f0 !important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.btn-ghost:hover{border-color:#ff3d81 !important;color:#ff7ab6 !important}
+.hero{
+  background:
+    radial-gradient(860px 440px at 50% -14%,rgba(255,61,129,.15),transparent 62%),
+    radial-gradient(600px 340px at 90% 8%,rgba(168,85,247,.12),transparent 60%) !important;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.nav{background:rgba(8,12,20,.72) !important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.12)}
+footer,.footer{background:#140a16 !important;border-top:1px solid rgba(255,255,255,.12)}
+.reveal{opacity:0;transform:translateY(26px) scale(.985);transition:opacity .6s cubic-bezier(.22,.61,.36,1),transform .6s cubic-bezier(.22,.61,.36,1);will-change:opacity,transform}
+.reveal.visible{opacity:1;transform:none}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:#0f0711}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#a855f7,#ff3d81);border-radius:99px;border:3px solid #0f0711}
+::selection{background:#ff3d81;color:#04070d}
+.title{filter:drop-shadow(0 0 26px rgba(255,61,129,.3))}
+.badge,.tag,.flag{background:rgba(255,61,129,.14) !important;color:#ff7ab6 !important;border:1px solid rgba(255,61,129,.3) !important}
+.kicker,.q,.num,.pnum,.mnum{color:#ff7ab6 !important}
+@media(prefers-reduced-motion:reduce){*{animation:none !important}.reveal{opacity:1 !important;transform:none !important;transition:none !important}}
 </style>
 </head>
 <body>
